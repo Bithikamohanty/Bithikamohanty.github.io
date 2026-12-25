@@ -3,165 +3,156 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bithika Mohanty</title>
-<meta name="description" content="Bithika Mohanty: data science, machine learning and data engineering projects.">
+<title>Bithika Mohanty, data science and machine learning</title>
+<meta name="description" content="Bithika Mohanty builds data science, machine learning and data engineering projects, and measures how well they work.">
 <meta property="og:title" content="Bithika Mohanty">
-<meta property="og:description" content="Data science, machine learning and data engineering projects.">
+<meta property="og:description" content="Data science, machine learning and data engineering projects, with measured results.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232346d8'/%3E%3Cpath d='M7 18h4v7H7zM14 12h4v13h-4zM21 7h4v18h-4z' fill='%23ffd23f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
 /* Change these colours to restyle the whole site */
-:root{color-scheme:light dark;--blue:light-dark(#2346d8,#1a2f94);--bg:light-dark(#fff,#0e1638);--ink:light-dark(#111b45,#eef1ff);--soft:light-dark(#4a5480,#b9c2ea);--pink:light-dark(#ffd3de,#402a56);--line:light-dark(#d5daf0,#33407a);--sun:#ffd23f}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--blue:light-dark(#2346d8,#1d37ad);--bg:light-dark(#fff,#0d1017);--ink:light-dark(#12151c,#f0f2f7);--soft:light-dark(#565d6d,#a5adbd);--line:light-dark(#dfe2e9,#2a303d);--link:light-dark(#2346d8,#9db1ff);--sun:#ffd23f;--rose:#ffb3c4}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
-.in{max-width:1160px;margin:auto}
-h1,h2,h3,p{margin:0}h1,h2{line-height:1.05;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(32px,4.2vw,44px)}h3{font-size:23px;line-height:1.2;font-weight:600}
-a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--sun);outline-offset:4px;border-radius:4px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--sun);color:#111b45;font-weight:600;text-decoration:none}
-.btn:hover{background:#ffe07a}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,dl,dd,figure{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.03;max-width:15em}h2{font-size:clamp(32px,4.2vw,46px);line-height:1.08}h3{font-size:clamp(24px,2.6vw,30px);line-height:1.15}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}.btn:hover{background:var(--blue);color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{background:var(--blue);color:#fff;padding:0 max(5vw,20px)}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding:14px 0}
-nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
-nav a:first-child{font-weight:700;font-size:20px;margin-right:auto}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero div{padding:24px 0 48px}.hero p{font-size:19px;margin:20px 0 28px;max-width:34em;color:#e4e9ff}
-.hero svg{display:block;width:100%;height:auto;align-self:end}
-.act{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.act a+a{min-height:44px;display:flex;align-items:center}
-@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero div{padding:20px 0 24px}}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,20px)}
+nav{display:flex;align-items:center;gap:clamp(14px,3vw,32px);min-height:64px;font-weight:500}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{color:var(--link)}nav a:first-child{margin-right:auto;font-weight:600;font-size:19px}
+.hero p{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:36em;margin:24px 0 32px}.act{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}.act a+a{display:flex;align-items:center;min-height:44px;font-weight:500}
+@media(max-width:560px){nav a:nth-child(4){display:none}nav{font-size:15px}nav a:first-child{font-size:17px}}
 </style>
-<header class="top"><div class="in">
-  <nav aria-label="Main"><a href="#home">Bithika Mohanty</a><a href="#work">Work</a><a href="#repos">All projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  <div class="hero" id="home">
-    <div>
-      <h1>Hi, I’m Bithika. I turn data into things people can use.</h1>
-      <p>I build practical projects in data science, machine learning and data engineering, mostly in Python and with real-world data.</p>
-      <span class="act"><a class="btn" href="#work">See my work</a><a href="https://github.com/Bithikamohanty">My GitHub</a></span>
-    </div>
-    <svg viewBox="0 0 600 500" role="img" aria-label="A desk with a computer, lamp and plant beside a window at sunrise">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9fb8"/><stop offset="1" stop-color="#ffe3c2"/></linearGradient>
-        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6ebff"/></linearGradient>
-        <clipPath id="win"><path d="M70 340V160a130 130 0 0 1 260 0v180z"/></clipPath>
-      </defs>
-      <path d="M56 354V160a144 144 0 0 1 288 0v194z" fill="#14299a"/>
-      <g clip-path="url(#win)">
-        <path fill="url(#sky)" d="M60 20h280v330H60z"/>
-        <circle cx="238" cy="168" r="42" fill="#ffd23f"/>
-        <path d="M60 236q70-70 130-20t150-30v170H60z" fill="#d987b4"/>
-        <path d="M60 280q90-60 160-14t120-18v110H60z" fill="#8c62bd"/>
-        <path d="M60 318q80-34 150-8t130-14v60H60z" fill="#4a419f"/>
-        <path d="M108 104h52a13 13 0 0 0-14-20 22 22 0 0 0-38 6 9 9 0 0 0 0 14z" fill="#fff" opacity=".85"/>
-      </g>
-      <path d="M200 30v310M70 200h260" stroke="#fff" stroke-width="8"/>
-      <path d="M70 340V160a130 130 0 0 1 260 0v180z" fill="none" stroke="#fff" stroke-width="10"/>
-      <path d="M48 338h304v16H48z" fill="#fff"/>
-      <!-- shelf -->
-      <path d="M400 132h160v10H400z" fill="#ffd3de"/>
-      <path d="M414 72h18v60h-18z" fill="#ffd23f"/><path d="M434 62h22v70h-22z" fill="#fff"/><path d="M458 80h16v52h-16z" fill="#ff8fab"/><path d="M480 132l12-58 17 4-12 54z" fill="#8ea4ff"/>
-      <!-- lamp -->
-      <path d="M526 404l-34-92 42-70" fill="none" stroke="#ffd23f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M534 218l34 34-62 22q-8-34 28-56z" fill="#ffd23f"/><path d="M568 252l-62 22q-3-10 0-20z" fill="#e2ab14"/>
-      <path d="M496 404h60v10h-60z" fill="#e2ab14"/>
-      <!-- monitor -->
-      <path d="M330 370h50l10 44h-70z" fill="#b8c3f5"/><path d="M330 370h50l3 13h-56z" fill="#8292d8"/>
-      <rect x="216" y="216" width="270" height="162" rx="12" fill="#0f1b57"/>
-      <rect x="226" y="226" width="250" height="142" rx="5" fill="url(#scr)"/>
-      <circle cx="240" cy="239" r="4" fill="#ff8fab"/><circle cx="253" cy="239" r="4" fill="#ffd23f"/>
-      <path d="M242 254h70v10h-70z" fill="#2346d8"/><path d="M242 270h46v6h-46z" fill="#aab6ea"/>
-      <path d="M242 350h218" stroke="#aab6ea" stroke-width="3"/>
-      <path d="M250 322h22v27h-22zM284 306h22v43h-22zM318 314h22v35h-22zM352 290h22v59h-22zM386 298h22v51h-22z" fill="#ff8fab"/><path d="M420 268h22v81h-22z" fill="#2346d8"/>
-      <path d="M261 304l34-18 34 8 34-26 34 6 34-26" fill="none" stroke="#e2ab14" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- plant -->
-      <g fill="#3fae7c"><path d="M130 352q-52-20-50-76 48 16 50 76z"/><path d="M134 352q-20-60 14-98 30 48-14 98z"/><path d="M138 352q6-50 58-58-4 50-58 58z" fill="#2b8a63"/></g>
-      <path d="M100 350h70l-9 64h-52z" fill="#ff8fab"/><path d="M142 350h28l-9 64h-19z" fill="#e06a8b"/>
-      <!-- desk -->
-      <path d="M20 414h560v22H20z" fill="#fff"/><path d="M20 430h560v8H20z" fill="#c4cdf7"/>
-      <path d="M58 438h20v62H58zM522 438h20v62h-20z" fill="#e4e9ff"/>
-      <path d="M262 402h150l8 12H254z" fill="#dfe5ff"/>
-      <path d="M206 384h32v24a6 6 0 0 1-6 6h-20a6 6 0 0 1-6-6z" fill="#ffd23f"/><path d="M206 390h-7a7 7 0 0 0 0 15h7" fill="none" stroke="#ffd23f" stroke-width="5"/>
-    </svg>
-  </div>
-</div></header>
-
-<main>
-<style>
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:36px}.head p{color:var(--soft);font-size:15px}
-.work{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 28px}
-.work article{grid-column:span 3}.work article:first-child{grid-column:span 6;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px 36px;align-items:center}
-.work svg{display:block;width:100%;height:auto;border-radius:16px}
-.work h3{margin:18px 0 8px}.work p{color:var(--soft)}.work a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-@media(max-width:620px){.work article,.work article:first-child{grid-column:span 6;display:block}}
-</style>
-<section class="band" id="work"><div class="in">
-  <div class="head"><h2>Selected work</h2></div>
-  <div class="work">
-    <article>
-      <svg viewBox="0 0 640 380" aria-hidden="true"><path fill="#ffd23f" d="M0 0h640v380H0z"/><rect x="70" y="56" width="500" height="268" rx="16" fill="#0f1b57"/><path d="M94 120h270M94 180h270M94 240h270M94 300h270" stroke="#2a3a86" stroke-width="2"/><path d="M94 262l30-24 28 14 32-50 30 18 32-44 30 26 34-58 32 16 22-34" fill="none" stroke="#ffd23f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="364" cy="126" r="9" fill="#fff"/><g fill="#ff8fab"><path d="M430 86h116v18H430zM456 112h90v18h-90zM484 138h62v18h-62zM508 164h38v18h-38z"/></g><g fill="#8ea4ff"><path d="M500 198h46v18h-46zM474 224h72v18h-72zM446 250h100v18H446zM422 276h124v18H422z"/></g></svg>
-      <div><h3>Market microstructure simulator</h3><p>A Python and C++ simulator of order books, matching engines and market making. Across 40 simulated markets, the Avellaneda–Stoikov strategy held 91% less inventory than a basic market maker. Its higher profit wasn’t statistically proven.</p><a href="https://github.com/Bithikamohanty/market-microstructure-simulator">View code</a></div>
-    </article>
-    <article>
-      <svg viewBox="0 0 480 300" aria-hidden="true"><path fill="#1a2f94" d="M0 0h480v300H0z"/><g fill="#fff"><circle cx="60" cy="50" r="3"/><circle cx="120" cy="210" r="2"/><circle cx="410" cy="60" r="3"/><circle cx="430" cy="220" r="2"/><circle cx="350" cy="30" r="2"/><circle cx="40" cy="140" r="2"/></g><clipPath id="gl"><circle cx="240" cy="155" r="88"/></clipPath><circle cx="240" cy="155" r="88" fill="#8ea4ff"/><g clip-path="url(#gl)"><path d="M160 100q40-46 84-30 20 24-10 42-8 34-44 28-30-8-30-40zM250 160q50-20 74 14-4 50-44 72-26-10-22-44-22-20-8-42z" fill="#3fae7c"/><path d="M280 60a100 100 0 0 1 0 190q90-90 0-190z" fill="#0f1b57" opacity=".25"/></g><ellipse cx="240" cy="155" rx="160" ry="44" transform="rotate(-18 240 155)" fill="none" stroke="#ffd23f" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/><path d="M382 92l22 4 8 18-14 16-22-6-6-18z" fill="#ff8fab"/></svg>
-      <h3>Earth &amp; Space Explorer</h3><p>Four interactive apps built on public NASA data: asteroids, wildfires and storms, global warming, and space pictures.</p><a href="https://bithikamohanty.github.io/earth-space-explorer/">Open the live site</a>
-    </article>
-    <article>
-      <svg viewBox="0 0 480 300" aria-hidden="true"><path fill="#ff8fab" d="M0 0h480v300H0z"/><path d="M120 50h150l34 34v216H120z" fill="#fff"/><path d="M270 50l34 34h-34z" fill="#ffd3de"/><path d="M146 84h36v12h12v0-12z" fill="none"/><path d="M158 78h14v14h14v14h-14v14h-14v-14h-14V92h14z" fill="#2346d8"/><path d="M146 146h130v10H146zM146 212h130v10H146zM146 234h90v10h-90z" fill="#c4cdf7"/><path d="M140 166h142v34H140z" fill="#ffd23f"/><path d="M146 178h120v10H146z" fill="#111b45"/><circle cx="330" cy="176" r="50" fill="#e4e9ff" stroke="#111b45" stroke-width="10"/><path d="M366 212l42 44" stroke="#111b45" stroke-width="16" stroke-linecap="round"/><path d="M308 176l16 16 30-32" fill="none" stroke="#2346d8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <h3>Clinical RAG</h3><p>A question-answering system for clinical evidence that checks its citations, looks for hallucinations and declines to answer when unsure.</p><a href="https://github.com/Bithikamohanty/clinical-rag">View code</a>
-    </article>
-  </div>
+<header class="bar"><nav class="in" aria-label="Main"><a href="#home">Bithika Mohanty</a><a href="#work">Work</a><a href="#repos">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main id="home">
+<section class="band hero" style="padding-bottom:clamp(40px,5vw,64px)"><div class="in">
+  <h1>I build machine learning and data projects, then measure how well they work.</h1>
+  <p>I’m Bithika Mohanty. I work across data science, machine learning and data engineering, mostly in Python and with real-world data.</p>
+  <span class="act"><a class="btn" href="#work">See the results</a><a href="https://github.com/Bithikamohanty">GitHub profile</a></span>
 </div></section>
 
 <style>
-.repos{padding-top:0}.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
-.tools input,.tools select{font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:12px;min-height:48px;padding:0 16px}.tools input{flex:1 1 240px}
-.tools :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-#list{list-style:none;margin:0;padding:0}
-#list li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) 150px;gap:6px 32px;padding:22px 0;border-top:2px solid var(--line)}
-#list p{color:var(--soft)}#list h3{font-size:20px;overflow-wrap:anywhere}#list .meta{font-size:15px;color:var(--soft)}#list .live{display:inline-block;padding:8px 0;font-weight:600}
-#note{color:var(--soft);font-size:15px}
+.sim{background:var(--blue);color:#fff;padding-block:clamp(32px,4vw,56px)}
+.simh{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px clamp(24px,5vw,72px);align-items:end}.simh p{margin-top:10px;color:#e3e8ff;max-width:38em}
+.ctl{display:flex;gap:20px;align-items:end}.ctl label{flex:1;font-weight:500}.ctl input{display:block;width:100%;height:44px;margin:0;accent-color:var(--sun)}
+.ctl button{font:inherit;font-weight:600;min-height:44px;min-width:88px;border:0;border-radius:99px;background:#fff;color:#12151c;cursor:pointer}
+#cv{display:block;width:100%;height:clamp(320px,38vw,430px);margin:24px 0 16px}
+.sim dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(24px,5vw,72px)}.sim dl div{border-top:2px solid var(--sun);padding-top:12px}.sim dl div+div{border-color:var(--rose)}.sim dd{font-size:clamp(17px,2.2vw,24px);font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.simh{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sim" aria-labelledby="simt"><div class="in">
+  <div class="simh"><div><h2 id="simt" style="font-size:clamp(24px,3vw,34px)">Try it: two trading strategies, one market</h2><p>Both buy and sell all day to earn a small margin. One adjusts its prices as unsold stock builds up. Drag the slider to change how cautious it is.</p></div>
+  <div class="ctl"><label for="g">Caution<input id="g" type="range" min="0" max="100" value="45"></label><button id="pp" type="button">Pause</button></div></div>
+  <canvas id="cv" role="img" aria-label="Moving chart of a simulated price, and the stock held by a cautious strategy and a basic strategy"></canvas>
+  <dl><div><dt>Cautious strategy, average stock held</dt><dd id="d1"></dd></div><div><dt>Basic strategy, average stock held</dt><dd id="d2"></dd></div></dl>
+  <p style="margin-top:20px;font-size:15px;color:#e3e8ff">A simplified toy running in your browser with random prices, inspired by my market microstructure simulator below.</p>
+</div></section>
+<script>
+{
+const c=document.getElementById('cv'),x=c.getContext('2d'),N=420,g=document.getElementById('g'),pp=document.getElementById('pp');
+let seed=11,run=!matchMedia('(prefers-reduced-motion:reduce)').matches,seen=true,s=100,A={q:0},B={q:0},h=[],last=0;
+const R=()=>{seed=seed*16807%2147483647;return seed/2147483647};
+function step(){
+ s+=(R()+R()+R()-1.5)*.16-(s-100)*.004;
+ const u=R(),v=R(),k=g.value/100*.35,e={s:s,f:0};
+ for(const [m,w] of [[A,k],[B,0]]){
+  const skew=m.q*w,b=Math.max(0,.5+skew),a=Math.max(0,.5-skew);
+  const buy=u<.55*Math.exp(-1.6*b),sell=v<.55*Math.exp(-1.6*a);
+  m.q+=buy-sell;if(m===A)e.f=buy-sell;
+ }
+ e.a=A.q;e.b=B.q;h.push(e);if(h.length>N)h.shift();
+}
+function line(f,col,w){x.beginPath();h.forEach((e,i)=>x.lineTo(i/(N-1)*W,f(e)));x.strokeStyle=col;x.lineWidth=w;x.lineJoin='round';x.stroke()}
+let W=0,H=0;
+function draw(){
+ const d=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;
+ if(c.width!==Math.round(W*d)||c.height!==Math.round(H*d)){c.width=Math.round(W*d);c.height=Math.round(H*d)}
+ x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);x.font='500 14px "Instrument Sans",system-ui,sans-serif';
+ const P=h.map(e=>e.s),lo=Math.min(...P),hi=Math.max(...P),t=H*.44,py=v=>30+(hi-v)/(hi-lo||1)*(t-44);
+ const top=H*.52,mid=top+26+(H-top-32)/2,m=Math.max(6,...h.map(e=>Math.max(Math.abs(e.a),Math.abs(e.b)))),qy=q=>mid-q/m*(H-top-36)/2;
+ x.fillStyle='#fff';x.fillText('Price, with the cautious strategy’s trades',0,14);x.fillText('Stock held',0,top+12);
+ x.fillStyle='#ffffff55';x.fillRect(0,mid,W,1);
+ line(e=>py(e.s),'#fff',2);
+ h.forEach((e,i)=>{if(!e.f||i%2)return;x.beginPath();x.arc(i/(N-1)*W,py(e.s)+(e.f>0?9:-9),2.5,0,7);x.fillStyle=e.f>0?'#ffd23f':'#a9baff';x.fill()});
+ line(e=>qy(e.b),'#ffb3c4',2.5);line(e=>qy(e.a),'#ffd23f',2.5);
+ const av=k=>(h.reduce((n,e)=>n+Math.abs(e[k]),0)/h.length).toFixed(1)+' units';
+ document.getElementById('d1').textContent=av('a');document.getElementById('d2').textContent=av('b');
+}
+for(let i=0;i<N;i++)step();draw();
+const tick=t=>{if(run&&seen&&t-last>45){last=t;step();draw()}requestAnimationFrame(tick)};requestAnimationFrame(tick);
+const lab=()=>pp.textContent=run?'Pause':'Play';lab();
+pp.onclick=()=>{run=!run;lab()};
+g.oninput=()=>{if(!run){for(let i=0;i<N;i++)step();draw()}};
+const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(c);
+const ro=new ResizeObserver(draw);ro.observe(c);document.fonts?.ready.then(draw);
+}
+</script>
+
+<style>
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:28px clamp(32px,6vw,88px);align-items:center;padding-top:clamp(48px,6vw,80px)}.case+.case{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.case p{color:var(--soft);margin:14px 0 20px}.case a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--link)}
+.case b{display:block;color:var(--ink);font-size:clamp(44px,5.4vw,64px);line-height:1;font-weight:600;letter-spacing:-.04em}.case b+span{display:block;margin:8px 0 28px;font-weight:500}
+.case img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}figcaption{margin-top:12px;font-size:15px;color:var(--soft)}
+#st{display:flex;height:clamp(220px,28vw,340px);border-radius:12px;overflow:hidden}#st i{flex:1}
+.bars div{margin-bottom:22px}.bars span{display:flex;justify-content:space-between;gap:16px;font-weight:500;margin-bottom:8px}.bars i{display:block;height:44px;border-radius:6px;background:linear-gradient(var(--blue),var(--blue)) no-repeat var(--line);background-size:var(--w) 100%}.bars div+div i{opacity:.6}.bars em{font-style:normal;font-weight:600}
+@media(max-width:700px){.case{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in">
+  <h2>Selected work</h2>
+  <article class="case"><div><b>91%</b><span>less stock held than a basic strategy</span><h3>Market microstructure simulator</h3><p>A trading simulator in Python and C++, with its own order book and matching engine. I compared two strategies across 40 simulated markets: the Avellaneda–Stoikov model also cut the average maximum drawdown by 82%. Its higher profit wasn’t statistically proven, and the report says so.</p><a href="https://github.com/Bithikamohanty/market-microstructure-simulator">Read the results</a></div>
+    <figure><img src="https://raw.githubusercontent.com/Bithikamohanty/market-microstructure-simulator/HEAD/docs/live-market.png" width="1600" height="1000" loading="lazy" alt="The simulator’s live market screen, with prices, trades, profit, inventory and the order book"><figcaption>The simulator’s live market screen</figcaption></figure></article>
+  <article class="case"><div><b>1.28°C</b><span>above the 1951–1980 average in 2024</span><h3>Earth &amp; Space Explorer</h3><p>Four interactive apps that turn public NASA data into something you can explore: global warming, near-Earth asteroids, wildfires and storms, and space pictures.</p><a href="https://bithikamohanty.github.io/earth-space-explorer/">Open the live site</a></div>
+    <figure><div id="st" role="img" aria-label="Warming stripes: one stripe per year from 1880 to 2025, changing from blue to deep red"></div><figcaption id="yr">Global temperature by year, 1880 to 2025. Data: NASA GISTEMP v4.</figcaption></figure></article>
+  <article class="case"><div><b>95.2%</b><span>accuracy on 12,536 unseen articles</span><h3>Fake news detection</h3><p>Models that sort real news from fake across three public datasets, with LIME and SHAP used to show which words drove each prediction. These results are for the WELFake dataset.</p><a href="https://github.com/Bithikamohanty/ai-fake-news-detection-xai">View the notebooks</a></div>
+    <figure class="bars"><div><span>Support vector machine<em>95.2%</em></span><i style="--w:95.2%"></i></div><div><span>Naive Bayes<em>84.6%</em></span><i style="--w:84.6%"></i></div><figcaption>Accuracy on the WELFake test set</figcaption></figure></article>
+  <article class="case"><div><b>93.8%</b><span>of questions get a relevant passage first</span><h3>Clinical RAG</h3><p>Work in progress on a system that answers clinical questions from published evidence. The first stage is a tested search baseline, measured on 500 biomedical research questions.</p><a href="https://github.com/Bithikamohanty/clinical-rag">View the code</a></div>
+    <figure class="bars"><div><span>Relevant passage ranked first<em>93.8%</em></span><i style="--w:93.8%"></i></div><div><span>Relevant passage in the top three<em>97.4%</em></span><i style="--w:97.4%"></i></div><figcaption>BM25 keyword search baseline</figcaption></figure></article>
+</div></section>
+<script>
+{
+const T=[-17,-9,-11,-17,-29,-34,-32,-36,-18,-11,-36,-23,-28,-31,-31,-23,-11,-11,-28,-18,-9,-16,-29,-37,-47,-26,-22,-38,-42,-48,-43,-44,-37,-35,-16,-14,-36,-46,-30,-28,-27,-19,-29,-27,-27,-22,-11,-22,-20,-36,-16,-9,-16,-29,-13,-20,-15,-3,0,-2,12,18,6,9,20,9,-7,-3,-11,-11,-17,-7,1,8,-13,-14,-19,5,6,3,-2,6,3,5,-20,-11,-6,-2,-8,5,3,-8,1,16,-7,-1,-10,18,7,16,26,32,14,31,16,12,18,32,39,27,45,41,22,23,31,45,33,47,61,38,39,54,63,62,54,68,64,67,55,66,73,61,65,68,75,90,101,92,85,98,101,85,89,117,128,119],st=document.getElementById('st'),yr=document.getElementById('yr'),base=yr.textContent;
+const mix=(a,b,t)=>'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join()+')';
+const col=v=>v<0?mix([222,235,247],[8,69,148],Math.min(1,-v/45)):v<60?mix([254,224,210],[239,59,44],v/60):mix([239,59,44],[103,0,13],Math.min(1,(v-60)/68));
+T.forEach(v=>{const i=document.createElement('i');i.style.background=col(v);st.append(i)});
+st.onpointermove=e=>{const r=st.getBoundingClientRect(),i=Math.max(0,Math.min(T.length-1,Math.floor((e.clientX-r.left)/r.width*T.length)));yr.textContent=(1880+i)+': '+(T[i]<0?'−':'+')+(Math.abs(T[i])/100).toFixed(2)+'°C compared with 1951–1980'};
+st.onpointerleave=()=>yr.textContent=base;
+}
+</script>
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}.repos{border-top:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}.tools input,.tools select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:10px;min-height:48px;padding:0 16px}.tools input{flex:1 1 240px}
+#list{list-style:none;margin:0;padding:0}#list li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) 160px;gap:6px 32px;padding:24px 0;border-top:1px solid var(--line)}
+#list h3{font-size:20px;letter-spacing:-.01em;overflow-wrap:anywhere}#list h3 a{text-decoration:none}#list h3 a:hover{color:var(--link);text-decoration:underline}
+#list p{color:var(--soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.meta,#note{font-size:15px;color:var(--soft)}#list .live{display:inline-block;padding:8px 0;font-weight:600;color:var(--link)}
 @media(max-width:700px){#list li{grid-template-columns:minmax(0,1fr)}}
+.about .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px clamp(32px,7vw,104px)}.about{border-top:1px solid var(--line)}.about p{margin-top:20px;font-size:19px;max-width:34em}
+.about dl div{padding:18px 0;border-top:1px solid var(--line)}.about dt{color:var(--soft)}.about dd{font-size:20px;font-weight:500}
+.end{background:var(--blue);color:#fff}.end p{margin:14px 0 28px;font-size:19px;color:#e3e8ff}.end .btn{background:#fff;color:#12151c}.end .btn:hover{background:var(--sun)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;align-items:center;margin-top:clamp(48px,7vw,88px);padding-top:16px;border-top:1px solid #ffffff55}.foot a{display:flex;align-items:center;min-height:44px}
+@media(max-width:700px){.about .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band repos" id="repos"><div class="in">
   <div class="head"><h2>All projects</h2><p id="note" role="status">Loaded from GitHub</p></div>
   <div class="tools"><input id="q" type="search" placeholder="Search projects" aria-label="Search projects"><select id="lang" aria-label="Filter by language"><option value="">All languages</option></select></div>
   <ul id="list"></ul>
 </div></section>
-
-<style>
-.about{background:var(--pink)}.about .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,88px)}
-.about p{margin-top:20px;max-width:36em}dl{margin:0}dl div{padding:18px 0;border-top:2px solid var(--ink)}dt{font-weight:600;font-size:21px}dd{margin:4px 0 0}
-@media(max-width:620px){.about .in{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band about" id="about"><div class="in">
-  <div><h2>About me</h2>
-    <p>I’m a curious developer who enjoys turning data into meaningful insights. I like exploring new technologies, working with real-world datasets and turning ideas into projects that solve interesting problems.</p>
-    <p>I’m currently exploring machine learning, data science and data engineering, with a particular interest in AI, natural language processing and data analytics.</p></div>
-  <dl>
-    <div><dt>Languages</dt><dd>Python, SQL and C</dd></div>
-    <div><dt>Data science and machine learning</dt><dd>Pandas, NumPy and scikit-learn</dd></div>
-    <div><dt>Tools</dt><dd>Git, GitHub and Jupyter</dd></div>
-  </dl>
+  <div><h2>About me</h2><p>I’m a curious developer who enjoys turning data into meaningful insights. I like exploring new technologies and turning ideas into projects that solve interesting problems.</p><p>I’m particularly interested in AI, natural language processing and data analytics.</p></div>
+  <dl><div><dt>Languages</dt><dd>Python, SQL, C</dd></div><div><dt>Data and machine learning</dt><dd>Pandas, NumPy, scikit-learn</dd></div><div><dt>Tools</dt><dd>Git, GitHub, Jupyter</dd></div></dl>
 </div></section>
 </main>
-
-<style>
-.end{background:var(--blue);color:#fff}.end p{font-size:19px;margin:16px 0 28px;color:#e4e9ff}
-.mail{font-size:clamp(22px,4vw,36px);font-weight:600;overflow-wrap:anywhere}
-.foot{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;margin-top:clamp(40px,6vw,72px);padding-top:18px;border-top:1px solid #ffffff55}.foot span{margin-right:auto}.foot a{display:flex;align-items:center;min-height:44px}
-</style>
 <footer class="band end" id="contact"><div class="in">
-  <h2>Get in touch</h2>
-  <p>See what I’m building, or follow along on GitHub.</p>
-  <a class="mail" href="https://github.com/Bithikamohanty">github.com/Bithikamohanty</a>
+  <h2>Interested in my work?</h2><p>Follow what I’m building, or reach me through my profile.</p>
+  <a class="btn" href="https://github.com/Bithikamohanty">Find me on GitHub</a>
   <div class="foot"><span>Bithika Mohanty</span><a href="#home">Back to top</a></div>
 </div></footer>
 <script>
