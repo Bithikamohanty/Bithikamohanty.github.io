@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bithika Mohanty</title>
+<meta name="description" content="Bithika Mohanty: data science, machine learning and data engineering projects.">
+<meta property="og:title" content="Bithika Mohanty">
+<meta property="og:description" content="Data science, machine learning and data engineering projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232346d8'/%3E%3Cpath d='M7 18h4v7H7zM14 12h4v13h-4zM21 7h4v18h-4z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+/* Change these colours to restyle the whole site */
+:root{color-scheme:light dark;--blue:light-dark(#2346d8,#1a2f94);--bg:light-dark(#fff,#0e1638);--ink:light-dark(#111b45,#eef1ff);--soft:light-dark(#4a5480,#b9c2ea);--pink:light-dark(#ffd3de,#402a56);--line:light-dark(#d5daf0,#33407a);--sun:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.in{max-width:1160px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.05;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(32px,4.2vw,44px)}h3{font-size:23px;line-height:1.2;font-weight:600}
+a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--sun);outline-offset:4px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--sun);color:#111b45;font-weight:600;text-decoration:none}
+.btn:hover{background:#ffe07a}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--blue);color:#fff;padding:0 max(5vw,20px)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding:14px 0}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+nav a:first-child{font-weight:700;font-size:20px;margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero div{padding:24px 0 48px}.hero p{font-size:19px;margin:20px 0 28px;max-width:34em;color:#e4e9ff}
+.hero svg{display:block;width:100%;height:auto;align-self:end}
+.act{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.act a+a{min-height:44px;display:flex;align-items:center}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero div{padding:20px 0 24px}}
+</style>
+<header class="top"><div class="in">
+  <nav aria-label="Main"><a href="#home">Bithika Mohanty</a><a href="#work">Work</a><a href="#repos">All projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="hero" id="home">
+    <div>
+      <h1>Hi, I’m Bithika. I turn data into things people can use.</h1>
+      <p>I build practical projects in data science, machine learning and data engineering, mostly in Python and with real-world data.</p>
+      <span class="act"><a class="btn" href="#work">See my work</a><a href="https://github.com/Bithikamohanty">My GitHub</a></span>
+    </div>
+    <svg viewBox="0 0 600 500" role="img" aria-label="A desk with a computer, lamp and plant beside a window at sunrise">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9fb8"/><stop offset="1" stop-color="#ffe3c2"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6ebff"/></linearGradient>
+        <clipPath id="win"><path d="M70 340V160a130 130 0 0 1 260 0v180z"/></clipPath>
+      </defs>
+      <path d="M56 354V160a144 144 0 0 1 288 0v194z" fill="#14299a"/>
+      <g clip-path="url(#win)">
+        <path fill="url(#sky)" d="M60 20h280v330H60z"/>
+        <circle cx="238" cy="168" r="42" fill="#ffd23f"/>
+        <path d="M60 236q70-70 130-20t150-30v170H60z" fill="#d987b4"/>
+        <path d="M60 280q90-60 160-14t120-18v110H60z" fill="#8c62bd"/>
+        <path d="M60 318q80-34 150-8t130-14v60H60z" fill="#4a419f"/>
+        <path d="M108 104h52a13 13 0 0 0-14-20 22 22 0 0 0-38 6 9 9 0 0 0 0 14z" fill="#fff" opacity=".85"/>
+      </g>
+      <path d="M200 30v310M70 200h260" stroke="#fff" stroke-width="8"/>
+      <path d="M70 340V160a130 130 0 0 1 260 0v180z" fill="none" stroke="#fff" stroke-width="10"/>
+      <path d="M48 338h304v16H48z" fill="#fff"/>
+      <!-- shelf -->
+      <path d="M400 132h160v10H400z" fill="#ffd3de"/>
+      <path d="M414 72h18v60h-18z" fill="#ffd23f"/><path d="M434 62h22v70h-22z" fill="#fff"/><path d="M458 80h16v52h-16z" fill="#ff8fab"/><path d="M480 132l12-58 17 4-12 54z" fill="#8ea4ff"/>
+      <!-- lamp -->
+      <path d="M526 404l-34-92 42-70" fill="none" stroke="#ffd23f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M534 218l34 34-62 22q-8-34 28-56z" fill="#ffd23f"/><path d="M568 252l-62 22q-3-10 0-20z" fill="#e2ab14"/>
+      <path d="M496 404h60v10h-60z" fill="#e2ab14"/>
+      <!-- monitor -->
+      <path d="M330 370h50l10 44h-70z" fill="#b8c3f5"/><path d="M330 370h50l3 13h-56z" fill="#8292d8"/>
+      <rect x="216" y="216" width="270" height="162" rx="12" fill="#0f1b57"/>
+      <rect x="226" y="226" width="250" height="142" rx="5" fill="url(#scr)"/>
+      <circle cx="240" cy="239" r="4" fill="#ff8fab"/><circle cx="253" cy="239" r="4" fill="#ffd23f"/>
+      <path d="M242 254h70v10h-70z" fill="#2346d8"/><path d="M242 270h46v6h-46z" fill="#aab6ea"/>
+      <path d="M242 350h218" stroke="#aab6ea" stroke-width="3"/>
+      <path d="M250 322h22v27h-22zM284 306h22v43h-22zM318 314h22v35h-22zM352 290h22v59h-22zM386 298h22v51h-22z" fill="#ff8fab"/><path d="M420 268h22v81h-22z" fill="#2346d8"/>
+      <path d="M261 304l34-18 34 8 34-26 34 6 34-26" fill="none" stroke="#e2ab14" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- plant -->
+      <g fill="#3fae7c"><path d="M130 352q-52-20-50-76 48 16 50 76z"/><path d="M134 352q-20-60 14-98 30 48-14 98z"/><path d="M138 352q6-50 58-58-4 50-58 58z" fill="#2b8a63"/></g>
+      <path d="M100 350h70l-9 64h-52z" fill="#ff8fab"/><path d="M142 350h28l-9 64h-19z" fill="#e06a8b"/>
+      <!-- desk -->
+      <path d="M20 414h560v22H20z" fill="#fff"/><path d="M20 430h560v8H20z" fill="#c4cdf7"/>
+      <path d="M58 438h20v62H58zM522 438h20v62h-20z" fill="#e4e9ff"/>
+      <path d="M262 402h150l8 12H254z" fill="#dfe5ff"/>
+      <path d="M206 384h32v24a6 6 0 0 1-6 6h-20a6 6 0 0 1-6-6z" fill="#ffd23f"/><path d="M206 390h-7a7 7 0 0 0 0 15h7" fill="none" stroke="#ffd23f" stroke-width="5"/>
+    </svg>
+  </div>
+</div></header>
+
+<main>
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:36px}.head p{color:var(--soft);font-size:15px}
+.work{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 28px}
+.work article{grid-column:span 3}.work article:first-child{grid-column:span 6;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px 36px;align-items:center}
+.work svg{display:block;width:100%;height:auto;border-radius:16px}
+.work h3{margin:18px 0 8px}.work p{color:var(--soft)}.work a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media(max-width:620px){.work article,.work article:first-child{grid-column:span 6;display:block}}
+</style>
+<section class="band" id="work"><div class="in">
+  <div class="head"><h2>Selected work</h2></div>
+  <div class="work">
+    <article>
+      <svg viewBox="0 0 640 380" aria-hidden="true"><path fill="#ffd23f" d="M0 0h640v380H0z"/><rect x="70" y="56" width="500" height="268" rx="16" fill="#0f1b57"/><path d="M94 120h270M94 180h270M94 240h270M94 300h270" stroke="#2a3a86" stroke-width="2"/><path d="M94 262l30-24 28 14 32-50 30 18 32-44 30 26 34-58 32 16 22-34" fill="none" stroke="#ffd23f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="364" cy="126" r="9" fill="#fff"/><g fill="#ff8fab"><path d="M430 86h116v18H430zM456 112h90v18h-90zM484 138h62v18h-62zM508 164h38v18h-38z"/></g><g fill="#8ea4ff"><path d="M500 198h46v18h-46zM474 224h72v18h-72zM446 250h100v18H446zM422 276h124v18H422z"/></g></svg>
+      <div><h3>Market microstructure simulator</h3><p>A Python and C++ simulator of order books, matching engines and market making. Across 40 simulated markets, the Avellaneda–Stoikov strategy held 91% less inventory than a basic market maker. Its higher profit wasn’t statistically proven.</p><a href="https://github.com/Bithikamohanty/market-microstructure-simulator">View code</a></div>
+    </article>
+    <article>
+      <svg viewBox="0 0 480 300" aria-hidden="true"><path fill="#1a2f94" d="M0 0h480v300H0z"/><g fill="#fff"><circle cx="60" cy="50" r="3"/><circle cx="120" cy="210" r="2"/><circle cx="410" cy="60" r="3"/><circle cx="430" cy="220" r="2"/><circle cx="350" cy="30" r="2"/><circle cx="40" cy="140" r="2"/></g><clipPath id="gl"><circle cx="240" cy="155" r="88"/></clipPath><circle cx="240" cy="155" r="88" fill="#8ea4ff"/><g clip-path="url(#gl)"><path d="M160 100q40-46 84-30 20 24-10 42-8 34-44 28-30-8-30-40zM250 160q50-20 74 14-4 50-44 72-26-10-22-44-22-20-8-42z" fill="#3fae7c"/><path d="M280 60a100 100 0 0 1 0 190q90-90 0-190z" fill="#0f1b57" opacity=".25"/></g><ellipse cx="240" cy="155" rx="160" ry="44" transform="rotate(-18 240 155)" fill="none" stroke="#ffd23f" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/><path d="M382 92l22 4 8 18-14 16-22-6-6-18z" fill="#ff8fab"/></svg>
+      <h3>Earth &amp; Space Explorer</h3><p>Four interactive apps built on public NASA data: asteroids, wildfires and storms, global warming, and space pictures.</p><a href="https://bithikamohanty.github.io/earth-space-explorer/">Open the live site</a>
+    </article>
+    <article>
+      <svg viewBox="0 0 480 300" aria-hidden="true"><path fill="#ff8fab" d="M0 0h480v300H0z"/><path d="M120 50h150l34 34v216H120z" fill="#fff"/><path d="M270 50l34 34h-34z" fill="#ffd3de"/><path d="M146 84h36v12h12v0-12z" fill="none"/><path d="M158 78h14v14h14v14h-14v14h-14v-14h-14V92h14z" fill="#2346d8"/><path d="M146 146h130v10H146zM146 212h130v10H146zM146 234h90v10h-90z" fill="#c4cdf7"/><path d="M140 166h142v34H140z" fill="#ffd23f"/><path d="M146 178h120v10H146z" fill="#111b45"/><circle cx="330" cy="176" r="50" fill="#e4e9ff" stroke="#111b45" stroke-width="10"/><path d="M366 212l42 44" stroke="#111b45" stroke-width="16" stroke-linecap="round"/><path d="M308 176l16 16 30-32" fill="none" stroke="#2346d8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Clinical RAG</h3><p>A question-answering system for clinical evidence that checks its citations, looks for hallucinations and declines to answer when unsure.</p><a href="https://github.com/Bithikamohanty/clinical-rag">View code</a>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.repos{padding-top:0}.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.tools input,.tools select{font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:12px;min-height:48px;padding:0 16px}.tools input{flex:1 1 240px}
+.tools :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+#list{list-style:none;margin:0;padding:0}
+#list li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) 150px;gap:6px 32px;padding:22px 0;border-top:2px solid var(--line)}
+#list p{color:var(--soft)}#list h3{font-size:20px;overflow-wrap:anywhere}#list .meta{font-size:15px;color:var(--soft)}#list .live{display:inline-block;padding:8px 0;font-weight:600}
+#note{color:var(--soft);font-size:15px}
+@media(max-width:700px){#list li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band repos" id="repos"><div class="in">
+  <div class="head"><h2>All projects</h2><p id="note" role="status">Loaded from GitHub</p></div>
+  <div class="tools"><input id="q" type="search" placeholder="Search projects" aria-label="Search projects"><select id="lang" aria-label="Filter by language"><option value="">All languages</option></select></div>
+  <ul id="list"></ul>
+</div></section>
+
+<style>
+.about{background:var(--pink)}.about .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,88px)}
+.about p{margin-top:20px;max-width:36em}dl{margin:0}dl div{padding:18px 0;border-top:2px solid var(--ink)}dt{font-weight:600;font-size:21px}dd{margin:4px 0 0}
+@media(max-width:620px){.about .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about"><div class="in">
+  <div><h2>About me</h2>
+    <p>I’m a curious developer who enjoys turning data into meaningful insights. I like exploring new technologies, working with real-world datasets and turning ideas into projects that solve interesting problems.</p>
+    <p>I’m currently exploring machine learning, data science and data engineering, with a particular interest in AI, natural language processing and data analytics.</p></div>
+  <dl>
+    <div><dt>Languages</dt><dd>Python, SQL and C</dd></div>
+    <div><dt>Data science and machine learning</dt><dd>Pandas, NumPy and scikit-learn</dd></div>
+    <div><dt>Tools</dt><dd>Git, GitHub and Jupyter</dd></div>
+  </dl>
+</div></section>
+</main>
+
+<style>
+.end{background:var(--blue);color:#fff}.end p{font-size:19px;margin:16px 0 28px;color:#e4e9ff}
+.mail{font-size:clamp(22px,4vw,36px);font-weight:600;overflow-wrap:anywhere}
+.foot{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;margin-top:clamp(40px,6vw,72px);padding-top:18px;border-top:1px solid #ffffff55}.foot span{margin-right:auto}.foot a{display:flex;align-items:center;min-height:44px}
+</style>
+<footer class="band end" id="contact"><div class="in">
+  <h2>Get in touch</h2>
+  <p>See what I’m building, or follow along on GitHub.</p>
+  <a class="mail" href="https://github.com/Bithikamohanty">github.com/Bithikamohanty</a>
+  <div class="foot"><span>Bithika Mohanty</span><a href="#home">Back to top</a></div>
+</div></footer>
+<script>
+{
+// Projects load from GitHub on every visit, so new public repositories appear by themselves.
+const USER='Bithikamohanty';
+const HIDE=['bithikamohanty','bithikamohanty.github.io']; // profile README and this site
+// Optional nicer titles, and descriptions used only while a repository has none on GitHub.
+const EXTRA={
+ 'market-microstructure-simulator':['Market microstructure simulator','A Python and C++ simulator of limit order books, matching engines and market-making strategies.','Python'],
+ 'earth-space-explorer':['Earth & Space Explorer'],
+ 'clinical-rag':['Clinical RAG'],
+ 'Digit-recognition-':['Digit recognition','Draw a digit and a neural network trained on MNIST predicts it, with a heatmap of the pixels that mattered.'],
+ 'Intelligent-News-Headline-Classification':['News headline classification','Sorts headlines into world, sports, business and science/technology, and compares three models.'],
+ 'Sorting-Algorithms-Comparison':['Sorting algorithms comparison','A reproducible benchmark of five classic sorting algorithms across different kinds of data.'],
+ 'environmental-Data-Engineering-Analytics-Pipeline':['Environmental data pipeline'],
+ 'ai-fake-news-detection-xai':['Fake news detection with explainable AI'],
+ 'C.A.N.O.P.Y---UrbanOrbit---NASA-Space-Apps-Challenge---2025-Dublin-chapter':['C.A.N.O.P.Y., NASA Space Apps Challenge 2025']
+};
+// Saved copy, shown only if GitHub can't be reached.
+const SAVED=[{"name": "market-microstructure-simulator", "description": null, "language": "HTML", "homepage": null, "pushed_at": "2026-12-23T03:45:34Z", "has_pages": false, "fork": false}, {"name": "earth-space-explorer", "description": "Interactive NASA-powered space and climate projects", "language": "JavaScript", "homepage": null, "pushed_at": "2026-12-23T00:38:38Z", "has_pages": true, "fork": false}, {"name": "Bithikamohanty", "description": "Config files for my GitHub profile.", "language": null, "homepage": "https://github.com/Bithikamohanty", "pushed_at": "2026-09-25T11:36:31Z", "has_pages": false, "fork": false}, {"name": "clinical-rag", "description": "Evidence-grounded clinical RAG system with hybrid retrieval, citation verification, hallucination detection, and calibrated abstention.", "language": "Python", "homepage": null, "pushed_at": "2026-09-08T23:47:54Z", "has_pages": false, "fork": false}, {"name": "Digit-recognition-", "description": null, "language": "Python", "homepage": null, "pushed_at": "2026-02-03T03:26:04Z", "has_pages": false, "fork": false}, {"name": "Intelligent-News-Headline-Classification", "description": null, "language": "Python", "homepage": null, "pushed_at": "2026-01-25T03:31:37Z", "has_pages": false, "fork": false}, {"name": "Sorting-Algorithms-Comparison", "description": null, "language": "Python", "homepage": null, "pushed_at": "2026-01-05T13:19:48Z", "has_pages": false, "fork": false}, {"name": "environmental-Data-Engineering-Analytics-Pipeline", "description": "End-to-end environmental data engineering pipelines using Python, PostgreSQL, MongoDB, and Docker, featuring ETL workflows, feature engineering, and advanced analytical visualizations for weather, precipitation, and greenhouse gas emissions data.", "language": "Jupyter Notebook", "homepage": null, "pushed_at": "2026-01-02T14:06:45Z", "has_pages": false, "fork": false}, {"name": "ai-fake-news-detection-xai", "description": "This repository contains an AI-driven fake news detection project using multiple machine learning models across three datasets (CIC Truth Seeker, MC_Fake, and WELFake). The project follows the KDD framework and applies explainable AI techniques (LIME and SHAP) to improve transparency and interpretability of model predictions.", "language": "Jupyter Notebook", "homepage": null, "pushed_at": "2026-01-02T13:38:16Z", "has_pages": false, "fork": false}, {"name": "C.A.N.O.P.Y---UrbanOrbit---NASA-Space-Apps-Challenge---2025-Dublin-chapter", "description": "C.A.N.O.P.Y. (City Analytics for Nature Optimization, Planning & Yield) is a geospatial intelligence platform using satellite data and urban analytics to recommend tree planting and green roof sites for maximum health and climate benefits, while flagging infrastructure risks from heat, flooding, and subsidence. Smarter cities, healthier people.", "language": null, "homepage": null, "pushed_at": "2025-10-04T09:30:58Z", "has_pages": false, "fork": false}];
+const $=i=>document.getElementById(i), KEY='repos-v1';
+let repos=[];
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const link=(u,x,c)=>{const a=el('a',c,x);a.href=u;return a};
+const title=r=>EXTRA[r.name]?.[0]||r.name.replace(/[-_]+/g,' ').trim().replace(/^./,c=>c.toUpperCase());
+const about=r=>r.description||EXTRA[r.name]?.[1]||'';
+const lang=r=>EXTRA[r.name]?.[2]||r.language||'';
+const live=r=>/^https?:\/\//.test(r.homepage||'')?r.homepage:r.has_pages?'https://'+USER.toLowerCase()+'.github.io/'+encodeURIComponent(r.name)+'/':'';
+function draw(){
+ const q=$('q').value.trim().toLowerCase(),l=$('lang').value;
+ const show=repos.filter(r=>(!l||lang(r)===l)&&(title(r)+' '+r.name+' '+about(r)+' '+lang(r)).toLowerCase().includes(q));
+ $('list').replaceChildren(...show.map(r=>{
+  const li=el('li'),h=el('h3'),m=el('div','meta');
+  h.append(link('https://github.com/'+USER+'/'+encodeURIComponent(r.name),title(r)));
+  const mid=el('div');mid.append(el('p','',about(r)));
+  if(live(r))mid.append(link(live(r),'Open live site','live'));
+  m.append(el('div','',lang(r)),el('div','','Updated '+new Date(r.pushed_at).toLocaleDateString('en-IE',{month:'short',year:'numeric'})));
+  li.append(h,mid,m);return li}));
+ if(!show.length)$('list').append(el('li','','No projects match that search.'));
+}
+function use(all,note){
+ repos=all.filter(r=>!r.fork&&!r.private&&!HIDE.includes(r.name.toLowerCase())).sort((a,b)=>b.pushed_at.localeCompare(a.pushed_at));
+ const keep=$('lang').value;
+ $('lang').replaceChildren(new Option('All languages',''),...[...new Set(repos.map(lang).filter(Boolean))].sort().map(x=>new Option(x,x)));
+ $('lang').value=keep;if($('lang').selectedIndex<0)$('lang').value='';
+ $('note').textContent=repos.length+' projects, '+note;draw();
+}
+async function load(){
+ let old=null;try{old=JSON.parse(localStorage.getItem(KEY))}catch{}
+ use(old?.all||SAVED,'from a saved copy');
+ if(old&&Date.now()-old.at<6e5)return use(old.all,'live from GitHub');
+ try{
+  const all=[];
+  for(let p=1;;p++){
+   const res=await fetch('https://api.github.com/users/'+USER+'/repos?per_page=100&page='+p);
+   if(!res.ok)throw Error(res.status);
+   const part=await res.json();all.push(...part);if(part.length<100)break;
+  }
+  use(all,'live from GitHub');
+  try{localStorage.setItem(KEY,JSON.stringify({at:Date.now(),all:all.map(({name,description,language,homepage,pushed_at,has_pages,fork})=>({name,description,language,homepage,pushed_at,has_pages,fork}))}))}catch{}
+ }catch{}
+}
+$('q').addEventListener('input',draw);$('lang').addEventListener('change',draw);
+load();
+}
+</script>
+</body>
+</html>
