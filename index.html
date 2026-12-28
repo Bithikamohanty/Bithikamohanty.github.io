@@ -4,65 +4,224 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bithika Mohanty, data science and machine learning</title>
+<meta name="claude:search" content="Personal portfolio site for Bithika Mohanty, drawn as a neon city at night. Glass globes on the towers each hold a small animated universe for one data science or machine learning project. Visitors open projects, try a trading simulation and search all repositories.">
 <meta name="description" content="Bithika Mohanty builds data science, machine learning and data engineering projects, and measures how well they work.">
 <meta property="og:title" content="Bithika Mohanty">
 <meta property="og:description" content="Data science, machine learning and data engineering projects, with measured results.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232346d8'/%3E%3Cpath d='M7 18h4v7H7zM14 12h4v13h-4zM21 7h4v18h-4z' fill='%23ffd23f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070b24'/%3E%3Ccircle cx='16' cy='13' r='8' fill='none' stroke='%232ff3e0' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='13' r='3' fill='%23ffd84d'/%3E%3Cpath d='M9 23h14v9H9z' fill='%23ff3d81'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Tilt+Neon&display=swap">
 <style>
 /* Change these colours to restyle the whole site */
-:root{color-scheme:light dark;--blue:light-dark(#2346d8,#1d37ad);--bg:light-dark(#fff,#0d1017);--ink:light-dark(#12151c,#f0f2f7);--soft:light-dark(#565d6d,#a5adbd);--line:light-dark(#dfe2e9,#2a303d);--link:light-dark(#2346d8,#9db1ff);--sun:#ffd23f;--rose:#ffb3c4}
+:root{color-scheme:dark;--night:#060a20;--dusk:#0f1445;--ink:#f4f1ff;--soft:#b9bfe4;--line:#2c3474;--aqua:#2ff3e0;--rose:#ff4d8d;--sun:#ffd84d;--sky:#6ea8ff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--night)}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(56px,8vw,112px) max(5vw,20px)}.in{max-width:1160px;margin:auto}
-h1,h2,h3,p,dl,dd,figure{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.025em;text-wrap:balance}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.03;max-width:15em}h2{font-size:clamp(32px,4.2vw,46px);line-height:1.08}h3{font-size:clamp(24px,2.6vw,30px);line-height:1.15}
-a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}.btn:hover{background:var(--blue);color:#fff}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+h1,h2,h3,p,dl,dd,figure{margin:0}h1,h2,h3,.big{font-family:"Tilt Neon","Albert Sans",system-ui,sans-serif;font-weight:400;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,52px);line-height:1.08}h3{font-size:clamp(24px,2.6vw,31px);line-height:1.15}
+a{color:inherit;text-underline-offset:5px}canvas{display:block}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+button,input,select{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:2px solid var(--aqua);border-radius:99px;background:#07202f;color:var(--ink);font-weight:600;text-decoration:none;box-shadow:0 0 18px #2ff3e066,inset 0 0 14px #2ff3e044;cursor:pointer}.btn:hover{background:var(--aqua);color:#04121c}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,20px)}
-nav{display:flex;align-items:center;gap:clamp(14px,3vw,32px);min-height:64px;font-weight:500}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{color:var(--link)}nav a:first-child{margin-right:auto;font-weight:600;font-size:19px}
-.hero p{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:36em;margin:24px 0 32px}.act{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}.act a+a{display:flex;align-items:center;min-height:44px;font-weight:500}
-@media(max-width:560px){nav a:nth-child(4){display:none}nav{font-size:15px}nav a:first-child{font-size:17px}}
+.bar{position:sticky;top:0;z-index:5;background:var(--night);border-bottom:1px solid var(--line);padding:0 max(5vw,20px)}
+nav{display:flex;align-items:center;gap:clamp(12px,3vw,32px);min-height:60px;font-weight:500}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{color:var(--aqua)}nav a:first-child{margin-right:auto;font:400 21px "Tilt Neon",system-ui,sans-serif}
+.hero{position:relative;min-height:max(620px,calc(100svh - 60px));padding:clamp(28px,6vh,72px) max(5vw,20px) 170px;overflow:hidden}
+#city{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;pointer-events:none}.hero .in>*{max-width:min(47vw,590px)}.hero .in a{pointer-events:auto}
+h1{font-size:clamp(33px,4.1vw,56px);line-height:1.06;text-shadow:0 0 26px #ff4d8d88,0 0 3px #ff4d8d}
+.hero p{font-size:clamp(17px,1.5vw,20px);color:#d9dcf6;margin:20px 0 26px;text-shadow:0 1px 8px #060a20}
+.act{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}.act a+a{display:flex;align-items:center;min-height:44px;font-weight:500}
+#ports a{position:absolute;border-radius:50%;text-decoration:none}
+#ports span{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);white-space:nowrap;font:400 clamp(14px,1.4vw,18px)/1 "Tilt Neon",system-ui,sans-serif;padding:8px 12px;border:1.5px solid var(--c);border-radius:8px;background:#060a20;box-shadow:0 0 14px color-mix(in srgb,var(--c) 55%,transparent)}
+#ports a:hover span,#ports a:focus-visible span{background:var(--c);color:#060a20}
+.hero .pp{position:absolute;right:max(5vw,20px);bottom:14px;min-height:44px;padding:0 18px;border:1px solid #ffffff66;border-radius:99px;background:#060a20cc;cursor:pointer}
+@media(max-width:800px){.hero{padding-bottom:440px}.hero .in>*{max-width:34em}#ports span{padding:6px 8px;top:calc(100% + 8px)}}
+@media(max-width:560px){nav a:nth-child(4){display:none}nav{font-size:15px}nav a:first-child{font-size:18px}}
 </style>
 <header class="bar"><nav class="in" aria-label="Main"><a href="#home">Bithika Mohanty</a><a href="#work">Work</a><a href="#repos">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main id="home">
-<section class="band hero" style="padding-bottom:clamp(40px,5vw,64px)"><div class="in">
-  <h1>I build machine learning and data projects, then measure how well they work.</h1>
-  <p>I’m Bithika Mohanty. I work across data science, machine learning and data engineering, mostly in Python and with real-world data.</p>
-  <span class="act"><a class="btn" href="#work">See the results</a><a href="https://github.com/Bithikamohanty">GitHub profile</a></span>
+<section class="hero">
+  <canvas id="city" aria-hidden="true"></canvas>
+  <div class="in">
+    <h1>I build machine learning and data projects, then measure how well they work.</h1>
+    <p>I’m Bithika Mohanty. I work across data science, machine learning and data engineering, mostly in Python and with real-world data.</p>
+    <div class="act"><a class="btn" href="#work">See the results</a><a href="https://github.com/Bithikamohanty">GitHub profile</a></div>
+  </div>
+  <div id="ports">
+    <a href="#news" style="--c:#2ff3e0"><span>Fake news</span></a>
+    <a href="#earth" style="--c:#ffd84d"><span>Earth &amp; Space</span></a>
+    <a href="#market" style="--c:#ff4d8d"><span>Market simulator</span></a>
+    <a href="#rag" style="--c:#6ea8ff"><span>Clinical RAG</span></a>
+  </div>
+  <button class="pp" type="button">Pause motion</button>
+</section>
+
+<style>
+.sim{background:var(--dusk);padding-block:clamp(40px,5vw,72px)}
+.simh{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px clamp(24px,5vw,72px);align-items:end}.simh p{margin-top:10px;color:var(--soft);max-width:38em}
+.ctl{display:flex;gap:20px;align-items:end}.ctl label{flex:1;font-weight:500}.ctl input{display:block;width:100%;height:44px;margin:0;accent-color:var(--sun)}
+.simg{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px clamp(24px,4vw,56px);align-items:center;margin:26px 0 18px}
+#cv{width:100%;height:clamp(300px,34vw,400px)}#mo{width:100%;aspect-ratio:1}.simg figcaption{text-align:center;font-size:15px;color:var(--soft)}
+.sim dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(24px,5vw,72px)}.sim dd{font:400 clamp(24px,3.4vw,38px)/1.2 "Tilt Neon",system-ui,sans-serif;color:var(--sun)}.sim dl div+div dd{color:var(--rose)}
+@media(max-width:700px){.simh,.simg{grid-template-columns:minmax(0,1fr)}.simg figure{width:min(100%,320px);margin:auto}}
+</style>
+<section class="band sim" aria-labelledby="simt"><div class="in">
+  <div class="simh"><div><h2 id="simt" style="font-size:clamp(26px,3.2vw,38px)">Try it: two trading strategies, one market</h2><p>Both buy and sell all day to earn a small margin. One adjusts its prices as unsold stock builds up. Drag the slider to change how cautious it is.</p></div>
+  <div class="ctl"><label for="g">Caution<input id="g" type="range" min="0" max="100" value="45"></label><button class="pp btn" type="button">Pause</button></div></div>
+  <div class="simg"><canvas id="cv" role="img" aria-label="Moving chart of a simulated price, and the stock held by a cautious strategy and a basic strategy"></canvas>
+  <figure><canvas id="mo" role="img" aria-label="Two planets circling a star. The farther out a planet is, the more stock that strategy holds"></canvas><figcaption>The same market as a universe: the farther out the planet, the more stock it holds.</figcaption></figure></div>
+  <dl><div><dt>Cautious strategy, average stock held</dt><dd id="d1"></dd></div><div><dt>Basic strategy, average stock held</dt><dd id="d2"></dd></div></dl>
+  <p style="margin-top:18px;font-size:15px;color:var(--soft)">A simplified toy running in your browser with random prices, inspired by my market microstructure simulator below.</p>
 </div></section>
 
 <style>
-.sim{background:var(--blue);color:#fff;padding-block:clamp(32px,4vw,56px)}
-.simh{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px clamp(24px,5vw,72px);align-items:end}.simh p{margin-top:10px;color:#e3e8ff;max-width:38em}
-.ctl{display:flex;gap:20px;align-items:end}.ctl label{flex:1;font-weight:500}.ctl input{display:block;width:100%;height:44px;margin:0;accent-color:var(--sun)}
-.ctl button{font:inherit;font-weight:600;min-height:44px;min-width:88px;border:0;border-radius:99px;background:#fff;color:#12151c;cursor:pointer}
-#cv{display:block;width:100%;height:clamp(320px,38vw,430px);margin:24px 0 16px}
-.sim dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(24px,5vw,72px)}.sim dl div{border-top:2px solid var(--sun);padding-top:12px}.sim dl div+div{border-color:var(--rose)}.sim dd{font-size:clamp(17px,2.2vw,24px);font-weight:600;font-variant-numeric:tabular-nums}
-@media(max-width:700px){.simh{grid-template-columns:minmax(0,1fr)}}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px clamp(32px,6vw,88px);align-items:center;padding-top:clamp(56px,7vw,96px)}
+.case:nth-of-type(even)>div{order:2}
+.case p{color:var(--soft);margin:12px 0 18px}.case div>a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--c)}
+.big{display:block;font-size:clamp(60px,8vw,104px);line-height:1;color:#fff;text-shadow:0 0 4px var(--c),0 0 30px var(--c)}.big+span{display:block;margin:8px 0 26px;font-weight:500;font-size:19px}
+.case img{display:block;width:100%;height:auto;border-radius:10px;border:2px solid var(--rose);box-shadow:0 0 34px #ff4d8d55}figcaption{margin-top:12px;font-size:15px;color:var(--soft)}
+.globe{width:min(100%,480px);aspect-ratio:1;margin:auto}
+#st{display:flex;height:64px;margin-top:8px;border-radius:8px;overflow:hidden}#st i{flex:1}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.pick button{min-height:56px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:var(--dusk);cursor:pointer;line-height:1.25}.pick b{display:block;font:400 24px/1.1 "Tilt Neon",system-ui,sans-serif}.pick button[aria-pressed=true]{border-color:var(--aqua);box-shadow:0 0 16px #2ff3e055}
+.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px;font-size:15px;line-height:1.35;color:var(--soft)}.key b{display:block;font:400 28px/1.15 "Tilt Neon",system-ui,sans-serif;color:var(--k)}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}.case:nth-of-type(even)>div{order:0}}
 </style>
-<section class="band sim" aria-labelledby="simt"><div class="in">
-  <div class="simh"><div><h2 id="simt" style="font-size:clamp(24px,3vw,34px)">Try it: two trading strategies, one market</h2><p>Both buy and sell all day to earn a small margin. One adjusts its prices as unsold stock builds up. Drag the slider to change how cautious it is.</p></div>
-  <div class="ctl"><label for="g">Caution<input id="g" type="range" min="0" max="100" value="45"></label><button id="pp" type="button">Pause</button></div></div>
-  <canvas id="cv" role="img" aria-label="Moving chart of a simulated price, and the stock held by a cautious strategy and a basic strategy"></canvas>
-  <dl><div><dt>Cautious strategy, average stock held</dt><dd id="d1"></dd></div><div><dt>Basic strategy, average stock held</dt><dd id="d2"></dd></div></dl>
-  <p style="margin-top:20px;font-size:15px;color:#e3e8ff">A simplified toy running in your browser with random prices, inspired by my market microstructure simulator below.</p>
+<section class="band" id="work"><div class="in">
+  <h2>Selected work</h2>
+  <article class="case" id="market" style="--c:var(--rose)"><div><b class="big">91%</b><span>less stock held than a basic strategy</span><h3>Market microstructure simulator</h3><p>A trading simulator in Python and C++, with its own order book and matching engine. I compared two strategies across 40 simulated markets: the Avellaneda–Stoikov model also cut the average maximum drawdown by 82%. Its higher profit wasn’t statistically proven, and the report says so.</p><a href="https://github.com/Bithikamohanty/market-microstructure-simulator">Read the results</a></div>
+    <figure><img src="https://raw.githubusercontent.com/Bithikamohanty/market-microstructure-simulator/HEAD/docs/live-market.png" width="1600" height="1000" loading="lazy" alt="The simulator’s live market screen, with prices, trades, profit, inventory and the order book"><figcaption>The simulator’s live market screen</figcaption></figure></article>
+  <article class="case" id="earth" style="--c:var(--sun)"><div><b class="big">1.28°C</b><span>above the 1951–1980 average in 2024</span><h3>Earth &amp; Space Explorer</h3><p>Four interactive apps that turn public NASA data into something you can explore: global warming, near-Earth asteroids, wildfires and storms, and space pictures.</p><a href="https://bithikamohanty.github.io/earth-space-explorer/">Open the live site</a></div>
+    <figure><canvas class="globe" id="ge" aria-hidden="true"></canvas><div id="st" role="img" aria-label="Warming stripes: one stripe per year from 1880 to 2025, changing from blue to deep red"></div><figcaption id="yr">Global temperature by year, 1880 to 2025, wrapped around a planet. Data: NASA GISTEMP v4.</figcaption></figure></article>
+  <article class="case" id="news" style="--c:var(--aqua)"><div><b class="big">95.2%</b><span>accuracy on 12,536 unseen articles</span><h3>Fake news detection</h3><p>Models that sort real news from fake across three public datasets, with LIME and SHAP used to show which words drove each prediction. These results are for the WELFake dataset.</p><a href="https://github.com/Bithikamohanty/ai-fake-news-detection-xai">View the notebooks</a></div>
+    <figure><canvas class="globe" id="gn" role="img" aria-label="A galaxy of 1,000 stars coloured by how many articles the chosen model sorts correctly"></canvas>
+    <div class="pick"><button type="button" data-a="952" aria-pressed="true"><b>95.2%</b>Support vector machine</button><button type="button" data-a="846" aria-pressed="false"><b>84.6%</b>Naive Bayes</button></div><figcaption id="nc" role="status"></figcaption></figure></article>
+  <article class="case" id="rag" style="--c:var(--sky)"><div><b class="big">93.8%</b><span>of questions get a relevant passage first</span><h3>Clinical RAG</h3><p>Work in progress on a system that answers clinical questions from published evidence. The first stage is a tested search baseline, measured on 500 biomedical research questions.</p><a href="https://github.com/Bithikamohanty/clinical-rag">View the code</a></div>
+    <figure><canvas class="globe" id="gr" role="img" aria-label="500 stars, one per question: 469 in the bright core, 18 in a ring around it and 13 drifting outside"></canvas>
+    <div class="key"><div style="--k:var(--sky)"><b>469</b>in the core: relevant passage ranked first</div><div style="--k:var(--sun)"><b>18</b>in the ring: second or third, so 97.4% in the top three</div><div style="--k:var(--rose)"><b>13</b>drifting: not in the top three</div></div><figcaption>One star per question. BM25 keyword search baseline.</figcaption></figure></article>
 </div></section>
+
+<style>
+.repos{background:linear-gradient(var(--dusk),#3a1452 78%,#7a1d5c);padding-bottom:0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:28px}#note{color:var(--soft);font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px}.tools input,.tools select{font-size:16px;background:var(--night);border:1px solid #6a74c4;border-radius:10px;min-height:48px;padding:0 16px}.tools input{flex:1 1 240px}
+#list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:52px clamp(14px,2vw,26px);align-items:end;min-height:240px}
+#list li{position:relative;display:flex;flex-direction:column;padding:22px 20px 20px;background:var(--night);border:2px solid var(--c);border-bottom:0;box-shadow:0 0 22px color-mix(in srgb,var(--c) 35%,transparent)}
+#list li:nth-child(3n+1){border-radius:28px 0 0 0;padding-bottom:64px}#list li:nth-child(3n+2){padding-bottom:104px}#list li:nth-child(3n){border-radius:0 28px 0 0}
+#list li.none{border:0;box-shadow:none;background:none;border-radius:0;grid-column:1/-1;align-self:center;font-size:20px}
+#list li:not(.none)::before{content:"";position:absolute;bottom:100%;right:26%;width:3px;height:30px;background:linear-gradient(#fff,var(--c));margin-bottom:2px}
+#list li:not(.none)::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:var(--h,0);background:radial-gradient(circle,var(--c) 0 0) 0 0/100% 0,repeating-linear-gradient(90deg,#ffe9a8 0 12px,transparent 12px 28px);-webkit-mask:repeating-linear-gradient(#000 0 14px,transparent 14px 26px);mask:repeating-linear-gradient(#000 0 14px,transparent 14px 26px);opacity:.55}
+#list li:nth-child(3n+1){--h:40px}#list li:nth-child(3n+2){--h:80px}
+#list canvas{width:104px;height:104px;margin-bottom:12px}
+#list h3{font-size:22px;overflow-wrap:anywhere}#list h3 a{text-decoration:none}#list h3 a:hover{color:var(--c);text-decoration:underline}
+#list p{color:var(--soft);font-size:16px;line-height:1.45;margin:8px 0 12px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;font-size:15px;color:var(--soft)}.meta div:first-child{color:var(--c);font-weight:600}#list .live{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--c)}
+.road{height:14px;margin:0 calc(-1*max(5vw,20px));background:var(--night);border-top:2px solid var(--rose);box-shadow:0 -6px 26px #ff4d8d99}
+.about .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px clamp(32px,7vw,96px);align-items:center}.about p{margin-top:18px;font-size:19px;max-width:34em}
+.about dt{color:var(--soft);margin-bottom:10px}.about dl{display:grid;gap:26px}.about dd{display:flex;flex-wrap:wrap;gap:12px}.about dd span{font:400 clamp(22px,2.4vw,29px)/1 "Tilt Neon",system-ui,sans-serif;padding:13px 18px;border:2px solid var(--c);border-radius:10px;text-shadow:0 0 12px var(--c);box-shadow:0 0 16px color-mix(in srgb,var(--c) 45%,transparent),inset 0 0 14px color-mix(in srgb,var(--c) 28%,transparent)}
+@media(max-width:700px){.about .in{grid-template-columns:minmax(0,1fr)}}
+.end{position:relative;overflow:hidden;padding-bottom:0}.end .in{position:relative}.end p{margin:14px 0 26px;font-size:19px;color:#d9dcf6}
+#c2{position:absolute;inset:0;width:100%;height:100%}.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;align-items:center;margin-top:270px;min-height:60px}.foot a{display:flex;align-items:center;min-height:44px}
+</style>
+<section class="band repos" id="repos"><div class="in">
+  <div class="head"><h2>All projects</h2><p id="note" role="status">Loaded from GitHub</p></div>
+  <div class="tools"><input id="q" type="search" placeholder="Search projects" aria-label="Search projects"><select id="lang" aria-label="Filter by language"><option value="">All languages</option></select></div>
+  <ul id="list"></ul>
+</div><div class="road"></div></section>
+<section class="band about" id="about"><div class="in">
+  <div><h2>About me</h2><p>I’m a curious developer who enjoys turning data into meaningful insights. I like exploring new technologies and turning ideas into projects that solve interesting problems.</p><p>I’m particularly interested in AI, natural language processing and data analytics.</p></div>
+  <dl><div style="--c:var(--aqua)"><dt>Languages</dt><dd><span>Python</span><span>SQL</span><span>C</span></dd></div><div style="--c:var(--rose)"><dt>Data and machine learning</dt><dd><span>Pandas</span><span>NumPy</span><span>scikit-learn</span></dd></div><div style="--c:var(--sun)"><dt>Tools</dt><dd><span>Git</span><span>GitHub</span><span>Jupyter</span></dd></div></dl>
+</div></section>
+</main>
+<footer class="band end" id="contact"><canvas id="c2" aria-hidden="true"></canvas><div class="in">
+  <h2>Interested in my work?</h2><p>Follow what I’m building, or reach me through my profile.</p>
+  <a class="btn" href="https://github.com/Bithikamohanty">Find me on GitHub</a>
+  <div class="foot"><span>Bithika Mohanty</span><a href="#home">Back to top</a></div>
+</div></footer>
+
 <script>
 {
-const c=document.getElementById('cv'),x=c.getContext('2d'),N=420,g=document.getElementById('g'),pp=document.getElementById('pp');
-let seed=11,run=!matchMedia('(prefers-reduced-motion:reduce)').matches,seen=true,s=100,A={q:0},B={q:0},h=[],last=0;
-const R=()=>{seed=seed*16807%2147483647;return seed/2147483647};
+const $=i=>document.getElementById(i),TAU=Math.PI*2;
+const AQUA='#2ff3e0',ROSE='#ff4d8d',SUN='#ffd84d',SKY='#6ea8ff';
+const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
+let run=!matchMedia('(prefers-reduced-motion:reduce)').matches,clock=20;
+
+/* ---------- drawing tools ---------- */
+const sprites={};
+function glow(x,col,cx,cy,rx,ry=rx,a=1){
+ let s=sprites[col];
+ if(!s){s=sprites[col]=document.createElement('canvas');s.width=s.height=128;const k=s.getContext('2d'),g=k.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,col);g.addColorStop(.25,col+'88');g.addColorStop(.6,col+'22');g.addColorStop(1,col+'00');k.fillStyle=g;k.fillRect(0,0,128,128)}
+ x.globalAlpha=a;x.drawImage(s,cx-rx,cy-ry,rx*2,ry*2);x.globalAlpha=1;
+}
+/* A glass globe. paint() draws the universe inside it. */
+function globe(x,cx,cy,r,col,paint,halo=1.75){
+ x.save();x.globalCompositeOperation='lighter';glow(x,col,cx,cy,r*halo,r*halo,.5);x.restore();
+ x.save();x.beginPath();x.arc(cx,cy,r,0,TAU);x.clip();
+ let g=x.createRadialGradient(cx,cy,0,cx,cy,r);g.addColorStop(0,'#141a58');g.addColorStop(1,'#03040f');x.fillStyle=g;x.fillRect(cx-r,cy-r,2*r,2*r);
+ x.globalCompositeOperation='lighter';paint(x,cx,cy,r);
+ g=x.createRadialGradient(cx,cy,r*.72,cx,cy,r);g.addColorStop(0,col+'00');g.addColorStop(1,col+'77');x.fillStyle=g;x.fillRect(cx-r,cy-r,2*r,2*r);
+ x.restore();
+ x.beginPath();x.arc(cx,cy,r,0,TAU);x.strokeStyle=col;x.lineWidth=Math.max(1.5,r*.022);x.stroke();
+ x.lineCap='round';x.strokeStyle='#ffffffb0';x.lineWidth=Math.max(1.5,r*.035);x.beginPath();x.arc(cx,cy,r*.87,3.55,4.35);x.stroke();
+ x.beginPath();x.arc(cx,cy,r*.87,4.5,4.6);x.stroke();
+}
+/* stars: [angle, radius, height, colour, size, speed] on a tilted, turning disc */
+function stars(x,S,cx,cy,r,t,tilt){
+ const c=Math.cos(tilt),n=Math.sin(tilt),k=Math.max(.8,r/125);
+ for(const s of S){const a=s[0]+t*s[5],X=Math.cos(a)*s[1],Z=Math.sin(a)*s[1],Y=s[2]*c-Z*n,d=1+(Z*c+s[2]*n)*.35,z=s[4]*k*d;
+  x.fillStyle=s[3];if(z>3.5){x.beginPath();x.arc(cx+X*r*d,cy+Y*r*d,z/2,0,TAU);x.fill()}else x.fillRect(cx+X*r*d-z/2,cy+Y*r*d-z/2,z,z)}
+}
+function galaxy(seed,n,arms,cols,wrong=0,bad=ROSE){
+ const R=rng(seed),S=[];
+ for(let i=0;i<n;i++){
+  if(i<wrong){S.push([R()*TAU,.35+R()*.5,(R()-.5)*.9,bad,2.6,.05+R()*.05]);continue}
+  const d=.05+Math.pow(R(),.75)*.8,a=(i%arms)*TAU/arms+d*4.6+(R()+R()-1)*.75;
+  S.push([a,d,(R()+R()-1)*.13*(1.15-d),cols[Math.floor(R()*cols.length)],1+R()*1.3,.16]);
+ }
+ return S;
+}
+
+/* ---------- the four project universes ---------- */
+let acc=952;
+const NEWS={952:galaxy(77,1000,2,[AQUA,'#c9fffa','#58b8ff'],48),846:galaxy(77,1000,2,[AQUA,'#c9fffa','#58b8ff'],154)};
+const news=t=>(x,cx,cy,r)=>{glow(x,AQUA,cx,cy,r*.75,r*.4,.45);glow(x,'#ffffff',cx,cy,r*.2,r*.17,.9);stars(x,NEWS[acc],cx,cy,r,t,1.0)};
+
+const RAG=[];{const R=rng(5);
+ for(let i=0;i<469;i++){const u=R()*2-1,d=.4*Math.cbrt(R());RAG.push([R()*TAU,d*Math.sqrt(1-u*u),d*u,R()<.5?SKY:'#dbe7ff',1.4+R(),.22])}
+ for(let i=0;i<18;i++)RAG.push([i/18*TAU,.64,0,SUN,4.4,.14]);
+ for(let i=0;i<13;i++)RAG.push([i/13*TAU+R()*.3,.8+R()*.08,(R()-.5)*.36,ROSE,4,-.05])}
+const rag=t=>(x,cx,cy,r)=>{glow(x,SKY,cx,cy,r*.6,r*.6,.6);x.strokeStyle='#ffd84d55';x.lineWidth=1;x.beginPath();x.ellipse(cx,cy,r*.64,r*.64*Math.sin(.42),0,0,TAU);x.stroke();stars(x,RAG,cx,cy,r,t,.42)};
+
+const T=[-17,-9,-11,-17,-29,-34,-32,-36,-18,-11,-36,-23,-28,-31,-31,-23,-11,-11,-28,-18,-9,-16,-29,-37,-47,-26,-22,-38,-42,-48,-43,-44,-37,-35,-16,-14,-36,-46,-30,-28,-27,-19,-29,-27,-27,-22,-11,-22,-20,-36,-16,-9,-16,-29,-13,-20,-15,-3,0,-2,12,18,6,9,20,9,-7,-3,-11,-11,-17,-7,1,8,-13,-14,-19,5,6,3,-2,6,3,5,-20,-11,-6,-2,-8,5,3,-8,1,16,-7,-1,-10,18,7,16,26,32,14,31,16,12,18,32,39,27,45,41,22,23,31,45,33,47,61,38,39,54,63,62,54,68,64,67,55,66,73,61,65,68,75,90,101,92,85,98,101,85,89,117,128,119];
+const mix=(a,b,t)=>'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join()+')';
+const col=v=>v<0?mix([222,235,247],[8,69,148],Math.min(1,-v/45)):v<60?mix([254,224,210],[239,59,44],v/60):mix([239,59,44],[103,0,13],Math.min(1,(v-60)/68));
+const TC=T.map(col),ROCKS=galaxy(31,260,7,['#ffe9a8','#c9b48a','#ffffff']).map(s=>{s[1]=.74+s[1]*.2;s[2]*=.3;s[5]=.2;return s});
+const back=galaxy(9,130,5,['#ffffff','#9db4ff']).map(s=>{s[2]=(s[0]*7%2)-1;s[5]=.01;return s});
+const earth=t=>(x,cx,cy,r)=>{
+ stars(x,back,cx,cy,r,t,.3);
+ const p=r*.55,front=[],behind=[];
+ for(const s of ROCKS)(Math.sin(s[0]+t*s[5])<0?behind:front).push(s);
+ stars(x,front,cx,cy,r,t,-.32);
+ x.globalCompositeOperation='source-over';
+ x.save();x.translate(cx,cy);x.rotate(-.3);x.beginPath();x.arc(0,0,p,0,TAU);x.fillStyle='#1c2f63';x.fill();x.clip();
+ const n=T.length,off=t*.12;
+ for(let i=0;i<n;i++){let a=(i/n*TAU+off)%TAU;const w=TAU/n;if(a>Math.PI)a-=TAU;const l=a-w/2,q=a+w/2+.012;if(q<-Math.PI/2||l>Math.PI/2)continue;
+  const A=Math.sin(Math.max(-Math.PI/2,l))*p,B=Math.sin(Math.min(Math.PI/2,q))*p;
+  x.fillStyle=TC[i];x.beginPath();x.ellipse(0,0,Math.abs(A),p,0,-Math.PI/2,Math.PI/2,A<0);x.ellipse(0,0,Math.abs(B),p,0,Math.PI/2,-Math.PI/2,B>=0);x.fill()}
+ x.restore();
+ const g=x.createRadialGradient(cx-p*.45,cy-p*.5,p*.15,cx,cy,p*1.02);g.addColorStop(0,'#ffffff40');g.addColorStop(.45,'#00000000');g.addColorStop(1,'#02030ce0');x.fillStyle=g;x.beginPath();x.arc(cx,cy,p,0,TAU);x.fill();
+ x.globalCompositeOperation='lighter';stars(x,behind,cx,cy,r,t,-.32);
+};
+
+/* market: the same simulation that drives the chart */
+const N=420,g=$('g');let price=100,A={q:0,r:.1},B={q:0,r:.4},h=[];const R0=rng(11);
 function step(){
- s+=(R()+R()+R()-1.5)*.16-(s-100)*.004;
- const u=R(),v=R(),k=g.value/100*.35,e={s:s,f:0};
+ price+=(R0()+R0()+R0()-1.5)*.16-(price-100)*.004;
+ const u=R0(),v=R0(),k=g.value/100*.35,e={s:price,f:0};
  for(const [m,w] of [[A,k],[B,0]]){
   const skew=m.q*w,b=Math.max(0,.5+skew),a=Math.max(0,.5-skew);
   const buy=u<.55*Math.exp(-1.6*b),sell=v<.55*Math.exp(-1.6*a);
@@ -70,93 +229,120 @@ function step(){
  }
  e.a=A.q;e.b=B.q;h.push(e);if(h.length>N)h.shift();
 }
-function line(f,col,w){x.beginPath();h.forEach((e,i)=>x.lineTo(i/(N-1)*W,f(e)));x.strokeStyle=col;x.lineWidth=w;x.lineJoin='round';x.stroke()}
+for(let i=0;i<N;i++)step();
+const market=t=>(x,cx,cy,r)=>{
+ stars(x,back,cx,cy,r,t,.3);
+ const m=Math.max(6,...h.map(e=>Math.max(Math.abs(e.a),Math.abs(e.b)))),f=.62;
+ x.lineWidth=1;x.strokeStyle='#ffffff2e';for(const k of [.32,.56,.8]){x.beginPath();x.ellipse(cx,cy,r*k,r*k*f,0,0,TAU);x.stroke()}
+ glow(x,'#ffffff',cx,cy,r*.17,r*.17,.9);
+ for(const [k,c,w,p] of [['b',ROSE,.075,2],['a',SUN,.11,0]]){
+  const E=h.slice(-70);let X,Y;
+  E.forEach((e,i)=>{const sm=(Math.abs(e[k])+Math.abs((E[i-1]||e)[k])+Math.abs((E[i-2]||e)[k]))/3,d=.13+.72*sm/m,a=t*.55+p-(E.length-i)*.025;X=cx+Math.cos(a)*d*r;Y=cy+Math.sin(a)*d*r*f;x.globalAlpha=i/E.length*.8;x.fillStyle=c;const z=r*.03*(i/E.length)+.5;x.fillRect(X-z/2,Y-z/2,z,z)});
+  x.globalAlpha=1;glow(x,c,X,Y,r*w*2.6);x.fillStyle=c;x.beginPath();x.arc(X,Y,r*w*.75,0,TAU);x.fill();
+ }
+};
 let W=0,H=0;
-function draw(){
- const d=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;
- if(c.width!==Math.round(W*d)||c.height!==Math.round(H*d)){c.width=Math.round(W*d);c.height=Math.round(H*d)}
- x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);x.font='500 14px "Instrument Sans",system-ui,sans-serif';
- const P=h.map(e=>e.s),lo=Math.min(...P),hi=Math.max(...P),t=H*.44,py=v=>30+(hi-v)/(hi-lo||1)*(t-44);
+function chart(x,w,hh){
+ W=w;H=hh;x.font='500 15px "Albert Sans",system-ui,sans-serif';x.lineJoin='round';
+ const line=(f,c,lw)=>{x.beginPath();h.forEach((e,i)=>x.lineTo(i/(N-1)*W,f(e)));x.strokeStyle=c+'33';x.lineWidth=lw*4;x.stroke();x.strokeStyle=c;x.lineWidth=lw;x.stroke()};
+ const P=h.map(e=>e.s),lo=Math.min(...P),hi=Math.max(...P),t=H*.44,py=v=>32+(hi-v)/(hi-lo||1)*(t-46);
  const top=H*.52,mid=top+26+(H-top-32)/2,m=Math.max(6,...h.map(e=>Math.max(Math.abs(e.a),Math.abs(e.b)))),qy=q=>mid-q/m*(H-top-36)/2;
- x.fillStyle='#fff';x.fillText('Price, with the cautious strategy’s trades',0,14);x.fillText('Stock held',0,top+12);
+ x.fillStyle='#f4f1ff';x.fillText('Price, with the cautious strategy’s trades',0,14);x.fillText('Stock held',0,top+12);
  x.fillStyle='#ffffff55';x.fillRect(0,mid,W,1);
- line(e=>py(e.s),'#fff',2);
- h.forEach((e,i)=>{if(!e.f||i%2)return;x.beginPath();x.arc(i/(N-1)*W,py(e.s)+(e.f>0?9:-9),2.5,0,7);x.fillStyle=e.f>0?'#ffd23f':'#a9baff';x.fill()});
- line(e=>qy(e.b),'#ffb3c4',2.5);line(e=>qy(e.a),'#ffd23f',2.5);
+ line(e=>py(e.s),'#ffffff',2);
+ h.forEach((e,i)=>{if(!e.f||i%2)return;x.beginPath();x.arc(i/(N-1)*W,py(e.s)+(e.f>0?9:-9),2.5,0,7);x.fillStyle=e.f>0?SUN:AQUA;x.fill()});
+ line(e=>qy(e.b),ROSE,2.5);line(e=>qy(e.a),SUN,2.5);
  const av=k=>(h.reduce((n,e)=>n+Math.abs(e[k]),0)/h.length).toFixed(1)+' units';
- document.getElementById('d1').textContent=av('a');document.getElementById('d2').textContent=av('b');
+ $('d1').textContent=av('a');$('d2').textContent=av('b');
 }
-for(let i=0;i<N;i++)step();draw();
-const tick=t=>{if(run&&seen&&t-last>45){last=t;step();draw()}requestAnimationFrame(tick)};requestAnimationFrame(tick);
-const lab=()=>pp.textContent=run?'Pause':'Play';lab();
-pp.onclick=()=>{run=!run;lab()};
-g.oninput=()=>{if(!run){for(let i=0;i<N;i++)step();draw()}};
-const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(c);
-const ro=new ResizeObserver(draw);ro.observe(c);document.fonts?.ready.then(draw);
-}
-</script>
 
-<style>
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:28px clamp(32px,6vw,88px);align-items:center;padding-top:clamp(48px,6vw,80px)}.case+.case{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
-.case p{color:var(--soft);margin:14px 0 20px}.case a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--link)}
-.case b{display:block;color:var(--ink);font-size:clamp(44px,5.4vw,64px);line-height:1;font-weight:600;letter-spacing:-.04em}.case b+span{display:block;margin:8px 0 28px;font-weight:500}
-.case img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}figcaption{margin-top:12px;font-size:15px;color:var(--soft)}
-#st{display:flex;height:clamp(220px,28vw,340px);border-radius:12px;overflow:hidden}#st i{flex:1}
-.bars div{margin-bottom:22px}.bars span{display:flex;justify-content:space-between;gap:16px;font-weight:500;margin-bottom:8px}.bars i{display:block;height:44px;border-radius:6px;background:linear-gradient(var(--blue),var(--blue)) no-repeat var(--line);background-size:var(--w) 100%}.bars div+div i{opacity:.6}.bars em{font-style:normal;font-weight:600}
-@media(max-width:700px){.case{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="work"><div class="in">
-  <h2>Selected work</h2>
-  <article class="case"><div><b>91%</b><span>less stock held than a basic strategy</span><h3>Market microstructure simulator</h3><p>A trading simulator in Python and C++, with its own order book and matching engine. I compared two strategies across 40 simulated markets: the Avellaneda–Stoikov model also cut the average maximum drawdown by 82%. Its higher profit wasn’t statistically proven, and the report says so.</p><a href="https://github.com/Bithikamohanty/market-microstructure-simulator">Read the results</a></div>
-    <figure><img src="https://raw.githubusercontent.com/Bithikamohanty/market-microstructure-simulator/HEAD/docs/live-market.png" width="1600" height="1000" loading="lazy" alt="The simulator’s live market screen, with prices, trades, profit, inventory and the order book"><figcaption>The simulator’s live market screen</figcaption></figure></article>
-  <article class="case"><div><b>1.28°C</b><span>above the 1951–1980 average in 2024</span><h3>Earth &amp; Space Explorer</h3><p>Four interactive apps that turn public NASA data into something you can explore: global warming, near-Earth asteroids, wildfires and storms, and space pictures.</p><a href="https://bithikamohanty.github.io/earth-space-explorer/">Open the live site</a></div>
-    <figure><div id="st" role="img" aria-label="Warming stripes: one stripe per year from 1880 to 2025, changing from blue to deep red"></div><figcaption id="yr">Global temperature by year, 1880 to 2025. Data: NASA GISTEMP v4.</figcaption></figure></article>
-  <article class="case"><div><b>95.2%</b><span>accuracy on 12,536 unseen articles</span><h3>Fake news detection</h3><p>Models that sort real news from fake across three public datasets, with LIME and SHAP used to show which words drove each prediction. These results are for the WELFake dataset.</p><a href="https://github.com/Bithikamohanty/ai-fake-news-detection-xai">View the notebooks</a></div>
-    <figure class="bars"><div><span>Support vector machine<em>95.2%</em></span><i style="--w:95.2%"></i></div><div><span>Naive Bayes<em>84.6%</em></span><i style="--w:84.6%"></i></div><figcaption>Accuracy on the WELFake test set</figcaption></figure></article>
-  <article class="case"><div><b>93.8%</b><span>of questions get a relevant passage first</span><h3>Clinical RAG</h3><p>Work in progress on a system that answers clinical questions from published evidence. The first stage is a tested search baseline, measured on 500 biomedical research questions.</p><a href="https://github.com/Bithikamohanty/clinical-rag">View the code</a></div>
-    <figure class="bars"><div><span>Relevant passage ranked first<em>93.8%</em></span><i style="--w:93.8%"></i></div><div><span>Relevant passage in the top three<em>97.4%</em></span><i style="--w:97.4%"></i></div><figcaption>BM25 keyword search baseline</figcaption></figure></article>
-</div></section>
-<script>
-{
-const T=[-17,-9,-11,-17,-29,-34,-32,-36,-18,-11,-36,-23,-28,-31,-31,-23,-11,-11,-28,-18,-9,-16,-29,-37,-47,-26,-22,-38,-42,-48,-43,-44,-37,-35,-16,-14,-36,-46,-30,-28,-27,-19,-29,-27,-27,-22,-11,-22,-20,-36,-16,-9,-16,-29,-13,-20,-15,-3,0,-2,12,18,6,9,20,9,-7,-3,-11,-11,-17,-7,1,8,-13,-14,-19,5,6,3,-2,6,3,5,-20,-11,-6,-2,-8,5,3,-8,1,16,-7,-1,-10,18,7,16,26,32,14,31,16,12,18,32,39,27,45,41,22,23,31,45,33,47,61,38,39,54,63,62,54,68,64,67,55,66,73,61,65,68,75,90,101,92,85,98,101,85,89,117,128,119],st=document.getElementById('st'),yr=document.getElementById('yr'),base=yr.textContent;
-const mix=(a,b,t)=>'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join()+')';
-const col=v=>v<0?mix([222,235,247],[8,69,148],Math.min(1,-v/45)):v<60?mix([254,224,210],[239,59,44],v/60):mix([239,59,44],[103,0,13],Math.min(1,(v-60)/68));
-T.forEach(v=>{const i=document.createElement('i');i.style.background=col(v);st.append(i)});
+/* ---------- the city ---------- */
+const NEON=[AQUA,ROSE,SUN,SKY];
+function tube(x,c,w,path){x.save();x.lineCap='round';x.lineJoin='round';x.strokeStyle=c;x.shadowColor=c;x.shadowBlur=w*7;x.lineWidth=w;x.beginPath();path();x.stroke();x.stroke();x.shadowBlur=0;x.strokeStyle='#ffffffcc';x.lineWidth=w*.35;x.stroke();x.restore()}
+function tower(x,R,bx,by,w,hh,o){
+ const top=by-hh,side=w*.22,f=x.createLinearGradient(0,top,0,by);f.addColorStop(0,o.a);f.addColorStop(1,o.b);
+ x.fillStyle=f;x.fillRect(bx,top,w,hh);x.fillStyle='#00000066';x.fillRect(bx+w-side,top,side,hh);
+ const cw=o.cell,ch=cw*1.35,tint=NEON[Math.floor(R()*4)];
+ for(let y=top+ch*1.2;y<by-ch;y+=ch){const lit=R()<.16?.95:o.lit*(.4+R());
+  for(let X=bx+cw*.6;X<bx+w-cw*.7;X+=cw){if(R()>lit)continue;x.globalAlpha=(X>bx+w-side?.4:1)*(.35+R()*.65)*o.al;x.fillStyle=R()<.68?'#ffdf9a':R()<.6?tint:'#dfe9ff';x.fillRect(X,y,cw*.55,ch*.5)}}
+ x.globalAlpha=1;
+ if(!o.trim)return;
+ const c=o.c||NEON[Math.floor(R()*4)],k=R();
+ if(o.c||k<.45)tube(x,c,2,()=>{x.moveTo(bx,by);x.lineTo(bx,top);x.lineTo(bx+w,top);x.lineTo(bx+w,by)});
+ else if(k<.7)tube(x,c,2,()=>{for(let i=0;i<3;i++){const y=top+8+i*9;x.moveTo(bx+4,y);x.lineTo(bx+w-4,y)}});
+ else tube(x,c,2,()=>{x.moveTo(bx+w*.5,top-hh*.18);x.lineTo(bx+w*.5,top+hh*.55)});
+ if(k>.35&&!o.c){x.fillStyle=o.a;x.fillRect(bx+w*.3-1,top-26,2.5,26);glow(x,'#ff4d4d',bx+w*.3,top-27,8)}
+}
+function sign(x,txt,sx,sy,c,s){const v=[...txt],hh=v.length*s*1.02+s*.7;x.save();x.fillStyle='#060a20';x.fillRect(sx,sy,s*1.5,hh);x.restore();tube(x,c,2,()=>x.rect(sx,sy,s*1.5,hh));x.save();x.font=s+'px "Tilt Neon",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#fff';x.shadowColor=c;x.shadowBlur=12;v.forEach((l,i)=>{x.fillText(l,sx+s*.75,sy+s*.85+i*s*1.02);x.fillText(l,sx+s*.75,sy+s*.85+i*s*1.02)});x.restore()}
+function city(W,H,orbs,seed,amp){
+ const d=Math.min(devicePixelRatio||1,2),c=document.createElement('canvas');c.width=W*d;c.height=H*d;const x=c.getContext('2d');x.scale(d,d);
+ const R=rng(seed),by=H-Math.min(96,H*.13);
+ let s=x.createLinearGradient(0,0,0,by);s.addColorStop(0,'#060a20');s.addColorStop(.4,'#10184f');s.addColorStop(.74,'#3f1a68');s.addColorStop(1,'#d8347a');x.fillStyle=s;x.fillRect(0,0,W,H);
+ for(let i=0;i<W*H/2600;i++){x.globalAlpha=.2+R()*.7;x.fillStyle=R()<.8?'#fff':NEON[Math.floor(R()*4)];const z=.6+R()*1.3;x.fillRect(R()*W,R()*R()*by*.85,z,z)}x.globalAlpha=1;
+ for(const [k,a,b,cell,lit,al,trim] of [[.92,'#33246f','#8b2b78',5,.3,.45,0],[.66,'#1a1c5c','#4a1f68',7,.42,.75,1],[.42,'#0a0e33','#171548',9,.5,1,1]]){
+  if(k<.5&&orbs)for(const o of [...orbs].sort((p,q)=>p.y-q.y)){ // orb towers stand between the mid and near rows
+   const w=o.r*1.25,ty=o.y+o.r*1.02;tower(x,R,o.x-w/2,by,w,by-ty,{a:'#0d1140',b:'#1d1a58',cell:Math.max(6,w/9),lit:.5,al:1,trim:1,c:o.c});
+   x.fillStyle='#0d1140';x.beginPath();x.moveTo(o.x-w/2,ty+2);x.lineTo(o.x-o.r*.75,o.y+o.r*.68);x.arc(o.x,o.y,o.r*1.02,2.42,.72,true);x.lineTo(o.x+w/2,ty+2);x.fill();
+   tube(x,o.c,2.5,()=>x.arc(o.x,o.y,o.r*1.1,.35,Math.PI-.35));
+  }
+  let X=-20;while(X<W+20){const w=(28+R()*54)*(1.25-k*.35),m=amp(X/W)*k*(.55+R()*.6);tower(x,R,X,by,w,Math.max(18,m*H),{a,b,cell,lit,al,trim});X+=w*(k>.6?.86:1.02)+R()*8}
+ }
+ if(orbs&&W>800){[['Python',.505,.3,AQUA],['NLP',.665,.22,ROSE],['Git',.29,.2,ROSE],['C',.12,.17,SKY]].forEach(([t,X,Y,c])=>sign(x,t,W*X,by-H*Y,c,20))}
+ // wet street
+ const w=H-by;x.fillStyle='#070a24';x.fillRect(0,by,W,w);x.save();x.beginPath();x.rect(0,by,W,w);x.clip();
+ for(let y=0;y<w;y+=2){const off=Math.sin(y*.9)*(1+y*.06),sy=by-2-y*2.6;x.globalAlpha=.62*(1-y/w*.75);x.drawImage(c,0,Math.max(0,sy*d),W*d,2.6*d,off,by+y,W,2)}
+ x.restore();x.globalAlpha=1;tube(x,ROSE,1.5,()=>{x.moveTo(0,by);x.lineTo(W,by)});
+ return {c,by};
+}
+const cars=(x,W,by,t,H)=>{x.globalCompositeOperation='lighter';
+ for(let i=0;i<16;i++){const lane=i%4,dir=lane%2?1:-1,sp=26+(i*37%31),L=W+200,p=((i*L/16*1.7+t*sp)%L+L)%L-100,X=dir>0?p:W-p,y=by-[10,H*.2,16,H*.31][lane]+Math.sin(X/W*5+lane)*(lane%2?9:0),c=dir>0?ROSE:SUN;
+  glow(x,c,X-dir*9,y,20,2.6,.75);glow(x,'#ffffff',X,y,4.5)}
+ x.globalCompositeOperation='source-over'};
+
+const ORB=[['#news',news,AQUA],['#earth',earth,SUN],['#market',market,ROSE],['#rag',rag,SKY]];
+let hero,key='';
+function place(W,H){const wide=W>800,m=Math.min(W*.5,H,760);
+ const L=wide?[[.605,.6,.105],[.745,.36,.185],[.89,.62,.13],[.94,.2,.088]].map(([x,y,r])=>[x*W,y*H,r*m]):[[.17,H-215,.1],[.46,H-290,.165],[.79,H-190,.115],[.82,H-352,.08]].map(([x,y,r])=>[x*W,y,r*Math.min(W,560)]);
+ return L.map(([x,y,r],i)=>({x,y,r,paint:ORB[i][1],c:ORB[i][2]}))}
+function drawCity(x,W,H,t){
+ const k=W+'x'+H+'x'+fontsIn;if(k!==key){key=k;const orbs=place(W,H),wide=W>800;
+  hero={...city(W,H,orbs,4242,u=>wide?(u<.5?.2:.2+.34*Math.min(1,(u-.5)*5)):170/H),orbs};
+  document.querySelectorAll('#ports a').forEach((a,i)=>{const o=orbs[i];a.style.cssText='--c:'+o.c+';left:'+(o.x-o.r)+'px;top:'+(o.y-o.r)+'px;width:'+2*o.r+'px;height:'+2*o.r+'px'})}
+ x.drawImage(hero.c,0,0,W,H);cars(x,W,hero.by,t,H);
+ for(const o of hero.orbs){globe(x,o.x,o.y,o.r,o.c,o.paint(t));x.globalCompositeOperation='lighter';glow(x,o.c,o.x+Math.sin(t*1.3+o.x)*3,hero.by+(H-hero.by)*.45,o.r*.8,(H-hero.by)*.7,.5);x.globalCompositeOperation='source-over'}
+}
+let end,key2='';
+function drawEnd(x,W,H,t){const k=W+'x'+H;if(k!==key2){key2=k;end=city(W,H,null,909,()=>210/H)}x.drawImage(end.c,0,0,W,H);cars(x,W,end.by,t,H*.45);
+ if(W>700){const r=Math.min(105,W*.09);globe(x,W*.8,H*.27,r,AQUA,(q,cx,cy,rr)=>{stars(q,back,cx,cy,rr,t,.3);glow(q,ROSE,cx,cy,rr*.6,rr*.35,.7);stars(q,END,cx,cy,rr,t,.9)})}}
+const END=galaxy(404,600,3,[ROSE,SUN,'#ffffff',AQUA]);
+
+/* ---------- one loop draws only what is on screen ---------- */
+let fontsIn=0;const scenes=new Map();
+const io=new IntersectionObserver(E=>E.forEach(e=>{const s=scenes.get(e.target);if(s){s.on=e.isIntersecting;if(s.on)paint(s)}}),{rootMargin:'80px'});
+const ro=new ResizeObserver(E=>E.forEach(e=>{const s=scenes.get(e.target);if(s&&s.on)paint(s)}));
+function add(c,draw){scenes.set(c,{c,draw,x:c.getContext('2d'),on:false});io.observe(c);ro.observe(c)}
+function paint(s){const c=s.c,d=Math.min(devicePixelRatio||1,2),w=c.clientWidth,hh=c.clientHeight;if(!w||!hh)return;
+ if(c.width!==Math.round(w*d)||c.height!==Math.round(hh*d)){c.width=Math.round(w*d);c.height=Math.round(hh*d)}
+ s.x.setTransform(d,0,0,d,0,0);s.x.clearRect(0,0,w,hh);s.draw(s.x,w,hh,clock)}
+const all=()=>scenes.forEach(s=>s.on&&paint(s));
+const solo=(u,c)=>(x,w,hh,t)=>globe(x,w/2,hh/2,w*.42,c,u(t),1.19);
+add($('city'),drawCity);add($('cv'),chart);add($('mo'),solo(market,ROSE));add($('ge'),solo(earth,SUN));add($('gn'),solo(news,AQUA));add($('gr'),solo(rag,SKY));add($('c2'),drawEnd);
+let last=0,acu=0;
+const tick=now=>{const dt=Math.min(.1,(now-last)/1000);if(run&&dt>.024){last=now;clock+=dt;acu+=dt;while(acu>.05){acu-=.05;step()}all()}else if(!run)last=now;requestAnimationFrame(tick)};requestAnimationFrame(tick);
+const pps=document.querySelectorAll('.pp'),lab=()=>pps.forEach((b,i)=>b.textContent=(run?'Pause':'Play')+(i?'':' motion'));lab();
+pps.forEach(b=>b.onclick=()=>{run=!run;lab()});
+g.oninput=()=>{if(!run){for(let i=0;i<N;i++)step();all()}};
+document.fonts?.load('20px "Tilt Neon"').then(()=>{fontsIn=1;all()}).catch(()=>{});
+
+/* ---------- project figures ---------- */
+const st=$('st'),yr=$('yr'),base=yr.textContent;
+TC.forEach(c=>{const i=document.createElement('i');i.style.background=c;st.append(i)});
 st.onpointermove=e=>{const r=st.getBoundingClientRect(),i=Math.max(0,Math.min(T.length-1,Math.floor((e.clientX-r.left)/r.width*T.length)));yr.textContent=(1880+i)+': '+(T[i]<0?'−':'+')+(Math.abs(T[i])/100).toFixed(2)+'°C compared with 1951–1980'};
 st.onpointerleave=()=>yr.textContent=base;
-}
-</script>
+const cap=()=>$('nc').textContent='Picture 1,000 articles as stars: '+acc+' sorted correctly in the galaxy, '+(1000-acc)+' wrong in pink. Accuracy on the WELFake test set.';cap();
+document.querySelectorAll('.pick button').forEach(b=>b.onclick=()=>{acc=+b.dataset.a;document.querySelectorAll('.pick button').forEach(o=>o.setAttribute('aria-pressed',o===b));cap();all()});
 
-<style>
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}.repos{border-top:1px solid var(--line)}
-.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}.tools input,.tools select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:10px;min-height:48px;padding:0 16px}.tools input{flex:1 1 240px}
-#list{list-style:none;margin:0;padding:0}#list li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) 160px;gap:6px 32px;padding:24px 0;border-top:1px solid var(--line)}
-#list h3{font-size:20px;letter-spacing:-.01em;overflow-wrap:anywhere}#list h3 a{text-decoration:none}#list h3 a:hover{color:var(--link);text-decoration:underline}
-#list p{color:var(--soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.meta,#note{font-size:15px;color:var(--soft)}#list .live{display:inline-block;padding:8px 0;font-weight:600;color:var(--link)}
-@media(max-width:700px){#list li{grid-template-columns:minmax(0,1fr)}}
-.about .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px clamp(32px,7vw,104px)}.about{border-top:1px solid var(--line)}.about p{margin-top:20px;font-size:19px;max-width:34em}
-.about dl div{padding:18px 0;border-top:1px solid var(--line)}.about dt{color:var(--soft)}.about dd{font-size:20px;font-weight:500}
-.end{background:var(--blue);color:#fff}.end p{margin:14px 0 28px;font-size:19px;color:#e3e8ff}.end .btn{background:#fff;color:#12151c}.end .btn:hover{background:var(--sun)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;align-items:center;margin-top:clamp(48px,7vw,88px);padding-top:16px;border-top:1px solid #ffffff55}.foot a{display:flex;align-items:center;min-height:44px}
-@media(max-width:700px){.about .in{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band repos" id="repos"><div class="in">
-  <div class="head"><h2>All projects</h2><p id="note" role="status">Loaded from GitHub</p></div>
-  <div class="tools"><input id="q" type="search" placeholder="Search projects" aria-label="Search projects"><select id="lang" aria-label="Filter by language"><option value="">All languages</option></select></div>
-  <ul id="list"></ul>
-</div></section>
-<section class="band about" id="about"><div class="in">
-  <div><h2>About me</h2><p>I’m a curious developer who enjoys turning data into meaningful insights. I like exploring new technologies and turning ideas into projects that solve interesting problems.</p><p>I’m particularly interested in AI, natural language processing and data analytics.</p></div>
-  <dl><div><dt>Languages</dt><dd>Python, SQL, C</dd></div><div><dt>Data and machine learning</dt><dd>Pandas, NumPy, scikit-learn</dd></div><div><dt>Tools</dt><dd>Git, GitHub, Jupyter</dd></div></dl>
-</div></section>
-</main>
-<footer class="band end" id="contact"><div class="in">
-  <h2>Interested in my work?</h2><p>Follow what I’m building, or reach me through my profile.</p>
-  <a class="btn" href="https://github.com/Bithikamohanty">Find me on GitHub</a>
-  <div class="foot"><span>Bithika Mohanty</span><a href="#home">Back to top</a></div>
-</div></footer>
-<script>
-{
+/* ---------- all projects ---------- */
 // Projects load from GitHub on every visit, so new public repositories appear by themselves.
 const USER='Bithikamohanty';
 const HIDE=['bithikamohanty','bithikamohanty.github.io']; // profile README and this site
@@ -174,7 +360,7 @@ const EXTRA={
 };
 // Saved copy, shown only if GitHub can't be reached.
 const SAVED=[{"name": "market-microstructure-simulator", "description": null, "language": "HTML", "homepage": null, "pushed_at": "2026-12-23T03:45:34Z", "has_pages": false, "fork": false}, {"name": "earth-space-explorer", "description": "Interactive NASA-powered space and climate projects", "language": "JavaScript", "homepage": null, "pushed_at": "2026-12-23T00:38:38Z", "has_pages": true, "fork": false}, {"name": "Bithikamohanty", "description": "Config files for my GitHub profile.", "language": null, "homepage": "https://github.com/Bithikamohanty", "pushed_at": "2026-09-25T11:36:31Z", "has_pages": false, "fork": false}, {"name": "clinical-rag", "description": "Evidence-grounded clinical RAG system with hybrid retrieval, citation verification, hallucination detection, and calibrated abstention.", "language": "Python", "homepage": null, "pushed_at": "2026-09-08T23:47:54Z", "has_pages": false, "fork": false}, {"name": "Digit-recognition-", "description": null, "language": "Python", "homepage": null, "pushed_at": "2026-02-03T03:26:04Z", "has_pages": false, "fork": false}, {"name": "Intelligent-News-Headline-Classification", "description": null, "language": "Python", "homepage": null, "pushed_at": "2026-01-25T03:31:37Z", "has_pages": false, "fork": false}, {"name": "Sorting-Algorithms-Comparison", "description": null, "language": "Python", "homepage": null, "pushed_at": "2026-01-05T13:19:48Z", "has_pages": false, "fork": false}, {"name": "environmental-Data-Engineering-Analytics-Pipeline", "description": "End-to-end environmental data engineering pipelines using Python, PostgreSQL, MongoDB, and Docker, featuring ETL workflows, feature engineering, and advanced analytical visualizations for weather, precipitation, and greenhouse gas emissions data.", "language": "Jupyter Notebook", "homepage": null, "pushed_at": "2026-01-02T14:06:45Z", "has_pages": false, "fork": false}, {"name": "ai-fake-news-detection-xai", "description": "This repository contains an AI-driven fake news detection project using multiple machine learning models across three datasets (CIC Truth Seeker, MC_Fake, and WELFake). The project follows the KDD framework and applies explainable AI techniques (LIME and SHAP) to improve transparency and interpretability of model predictions.", "language": "Jupyter Notebook", "homepage": null, "pushed_at": "2026-01-02T13:38:16Z", "has_pages": false, "fork": false}, {"name": "C.A.N.O.P.Y---UrbanOrbit---NASA-Space-Apps-Challenge---2025-Dublin-chapter", "description": "C.A.N.O.P.Y. (City Analytics for Nature Optimization, Planning & Yield) is a geospatial intelligence platform using satellite data and urban analytics to recommend tree planting and green roof sites for maximum health and climate benefits, while flagging infrastructure risks from heat, flooding, and subsidence. Smarter cities, healthier people.", "language": null, "homepage": null, "pushed_at": "2025-10-04T09:30:58Z", "has_pages": false, "fork": false}];
-const $=i=>document.getElementById(i), KEY='repos-v1';
+const KEY='repos-v1';
 let repos=[];
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
 const link=(u,x,c)=>{const a=el('a',c,x);a.href=u;return a};
@@ -182,17 +368,25 @@ const title=r=>EXTRA[r.name]?.[0]||r.name.replace(/[-_]+/g,' ').trim().replace(/
 const about=r=>r.description||EXTRA[r.name]?.[1]||'';
 const lang=r=>EXTRA[r.name]?.[2]||r.language||'';
 const live=r=>/^https?:\/\//.test(r.homepage||'')?r.homepage:r.has_pages?'https://'+USER.toLowerCase()+'.github.io/'+encodeURIComponent(r.name)+'/':'';
+const HUE={Python:AQUA,JavaScript:SUN,'Jupyter Notebook':ROSE};
+const KIND=[(s,c)=>galaxy(s,200,2,[c,'#ffffff']),(s,c)=>galaxy(s,200,4,[c,'#ffffff',SUN]),(s,c)=>galaxy(s,200,5,[c,'#ffffff']).map(p=>{p[1]=.5+p[1]*.35;return p}),(s,c)=>galaxy(s,180,1,[c,'#ffffff',SKY])];
+let minis=[];
 function draw(){
  const q=$('q').value.trim().toLowerCase(),l=$('lang').value;
  const show=repos.filter(r=>(!l||lang(r)===l)&&(title(r)+' '+r.name+' '+about(r)+' '+lang(r)).toLowerCase().includes(q));
+ minis.forEach(c=>{io.unobserve(c);ro.unobserve(c);scenes.delete(c)});minis=[];
  $('list').replaceChildren(...show.map(r=>{
-  const li=el('li'),h=el('h3'),m=el('div','meta');
-  h.append(link('https://github.com/'+USER+'/'+encodeURIComponent(r.name),title(r)));
-  const mid=el('div');mid.append(el('p','',about(r)));
-  if(live(r))mid.append(link(live(r),'Open live site','live'));
+  const li=el('li'),hd=el('h3'),m=el('div','meta'),c=HUE[lang(r)]||SKY,cv=el('canvas');
+  li.style.setProperty('--c',c);cv.setAttribute('aria-hidden','true');
+  let s=7;for(const ch of r.name)s=(s*31+ch.charCodeAt(0))%99991;s+=1;
+  const S=KIND[s%4](s,c),tilt=.5+s%8/10;
+  add(cv,(x,w,hh,t)=>globe(x,w/2,hh/2,w*.42,c,(k,cx,cy,rr)=>{glow(k,c,cx,cy,rr*.6,rr*.45,.7);stars(k,S,cx,cy,rr,t*1.4,tilt)},1.19));minis.push(cv);
+  hd.append(link('https://github.com/'+USER+'/'+encodeURIComponent(r.name),title(r)));
+  li.append(cv,hd,el('p','',about(r)));
+  if(live(r))li.append(link(live(r),'Open live site','live'));
   m.append(el('div','',lang(r)),el('div','','Updated '+new Date(r.pushed_at).toLocaleDateString('en-IE',{month:'short',year:'numeric'})));
-  li.append(h,mid,m);return li}));
- if(!show.length)$('list').append(el('li','','No projects match that search.'));
+  li.append(m);return li}));
+ if(!show.length)$('list').append(el('li','none','No projects match that search. Try another word or language.'));
 }
 function use(all,note){
  repos=all.filter(r=>!r.fork&&!r.private&&!HIDE.includes(r.name.toLowerCase())).sort((a,b)=>b.pushed_at.localeCompare(a.pushed_at));
